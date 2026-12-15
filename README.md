@@ -1,6 +1,8 @@
-# Thalenor's Descent — public landing page
+# Thalenor's Descent public landing page
 
 Static site for **GitHub Pages**. Keep this in the public repo `thalenors-descent-site`. Do **not** make the Godot game repository public just for the website.
+
+Marketing copy matches the Steam pitch: four champions, collapsing rift, keep the horde out of the vortex. Product name is **Thalenor's Descent** only (no Tournament of Heroes subtitle).
 
 ## Live URL
 

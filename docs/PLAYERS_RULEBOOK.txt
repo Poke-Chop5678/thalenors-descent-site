@@ -13,52 +13,49 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 
   WHAT YOU PLAY
   - A run is one play session with your party of four realm champions.
-  - Entry: Create New Party or Saved Parties → Enter the Void → Void Lobby.
-    Void Lobby is the hub for every run (not a separate “custom” or “campaign”
-    mode). Set Play Style, world size, difficulty, and Game Rules, then
-    Start New Run, Continue Run, or Multiplayer.
-  - Play Style (equal peers):
-    · Explore — procedural living labyrinth; clear quests and defeat Malakor.
-    · Defend — wave arena around a center vortex; clear waves for Journey
-      Points and push deeper. World size is How to Play + Small only.
-  - Tutorial run: How to Play on the Void Lobby size path — ephemeral, no
-    save slot.
+  - Entry: Create New Party or Saved Parties → Enter the Void → Game Lobby.
+    Game Lobby is the hub for every run (not a separate “custom” or “campaign”
+    mode). Pick a land, difficulty, and Game Rules, then Start New Run,
+    Continue Run, or Multiplayer.
+  - The game you start from Game Lobby: a wave arena around a center vortex.
+    Clear waves for Score; stop enemies before they reach the hole. Win on
+    Normal to open the next land. Easy is practice and does not open the next
+    land. Rules that mention Explore apply only if that style is offered in a
+    given build; it is not the storefront product.
   - Game Rules / difficulty presets change starting rules for a run. They are
     not separate game modes. Build a Labyrinth is Coming Soon and is not
-    offered in Void Lobby.
+    offered in Game Lobby.
 
   CLASSES AND REALMS
   - Realms: Frostfall, Dustveil, Everglade, Shadowfen.
-  - Classes (Choose Your Heroes): Crusader, Reaper, Strider, Occultist.
+  - Classes (Choose Your Champions): Warrior, Assassin, Archer, Wizard.
     Starting vitality, deck kits, and class specialty attacks follow the
     class you pick, not the realm slot alone.
 
   VICTORY
-  - Explore: win a tournament when living enemies are cleared and the
-    tournament boss (Malakor) is defeated. Reach Malakor via Spawner
-    artifacts, completed side quests, and gathering at the Boss Gate (see §12).
-  - Defend: clear each wave’s roster (regulars + disciple pack). Vortex leaks
-    remove that enemy from the roster but cost a party life. Wave Complete
-    grants Journey Points, gems, forge tokens, and +1 party life, then the
-    board reshuffles for the next wave. There is no Malakor Boss Gate win
-    condition in Defend — survival and Journey Points are the run score.
-  - After an Explore win, return to Void Lobby / saved party flow for the
-    next run setup.
+  - Defend: clear each wave’s roster (regulars + disciple pack). An enemy that
+    reaches the vortex escapes into Thalenor — they leave the roster but cost
+    a party life. Wave Complete adds Score only — it does not level the party.
+    Vitality and Deck Power mid-run come from chests, finds, Forge, and cards.
+    Survival and Score are the run boast; growth is kit and Forge.
+  - Win a land on Normal to unlock the next land (and harder difficulties as
+    the lobby describes).
 
   DEFEAT
-  - Game Over when party lives reach 0 ("The party has run out of lives!").
-  - Being wiped by Malakor (Explore) can also end the run.
+  - When party lives reach 0 ("The party has run out of lives!"), choose
+    REATTEMPT BOARD (restart this Surface or Dungeon board from wave 1 of
+    that board; lives refill for the new attempt) or GAME LOBBY (end the run).
 
   PARTY LIVES
-  - Starting lives depend on difficulty and Play Style (top bar). Explore
-    presets: Easy 7, Normal 5, Hard 5, Nightmare 3. Defend overlays start
-    at 4 on every difficulty. Game Rules / rewards can raise this.
+  - One shared pool on the top bar for the whole run. Difficulty presets set
+    the starting count (Custom rules can change it). Pickups (and chest Party
+    Life picks) add to the same number. Lives do not refill between waves or
+    lands.
   - Lose 1 party life when:
-    (1) A hero is reduced to 0 vitality in battle.
-    (2) Explore: living enemies exceed the board enemy cap at round start
-        (overrun — see Enemies), if overrun is enabled for that difficulty.
-    (3) Defend: an enemy reaches the center vortex (leak).
-  - When party lives reach 0, the run ends in defeat.
+    (1) A champion is reduced to 0 vitality in battle.
+    (2) An enemy reaches the center vortex and escapes into Thalenor.
+  - When party lives reach 0, reattempt this board from the start or return
+    to the Game Lobby.
 
 
 --------------------------------------------------------------------------------
@@ -66,16 +63,16 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 --------------------------------------------------------------------------------
 
   PHASES (in order during a round)
-  1. Invasion       — Round start: titles; defeated heroes respawn (round 2+);
+  1. Invasion       — Round start: titles; defeated champions respawn (round 2+);
                       enemies move; new enemies / spawners (newly summoned
                       enemies also move after a short beat); timed pickups and
                       hazards expire or appear (round 2+).
-  2. Prep           — Selection. For each hero: optionally place Holding cards,
+  2. Prep           — Selection. For each champion: optionally place Holding cards,
                       then choose Battle, Rest, or Search. If Battle, choose a
                       destination.
-  3. Hero Movement  — Heroes who chose Battle move to their destinations.
+  3. Champion Movement  — Champions who chose Battle move to their destinations.
                       Pickups and floor effects apply on the path / landing.
-  4. Execution      — Battles resolve in every room that has at least one hero
+  4. Execution      — Battles resolve in every room that has at least one champion
                       and at least one enemy.
   5. PostBattle     — After each battle: summary, then loot for participants.
   6. Cleanup        — Round advances; then the next Invasion begins.
@@ -83,10 +80,10 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   ROUNDS AND TOURNAMENTS
   - A tournament continues until you meet the victory conditions (or lose).
     There is no fixed “round N then boss appears” timer driving the win.
-  - Round 1: Heroes and enemies are summoned; maze walls rise; Prep begins.
-  - Round 2+: Defeated heroes respawn within the party tether ("A Hero is
+  - Round 1: Champions and enemies are summoned; maze walls rise; Prep begins.
+  - Round 2+: Defeated champions respawn within the party tether ("A Champion is
     Reborn") with vitality restored from their meta/equipment baseline.
-    Living heroes keep their current vitality — it does not fully reset each
+    Living champions keep their current vitality — it does not fully reset each
     round.
   - New tournament: vitality returns to the party’s meta baseline for that
     tournament start.
@@ -99,7 +96,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   ROOMS (6×6)
   - The board is divided into rooms (e.g. 36 in a full layout).
   - Each room has four pawn squares (2×2 on the 12×12 grid) and can hold up
-    to 4 pawns (heroes + enemies combined).
+    to 4 pawns (champions + enemies combined).
   - Movement and range are measured in pawn squares on the 12×12 grid.
 
   REALMS
@@ -107,8 +104,8 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - Realms matter for home floors, search rooms, enemy homes, and some perks.
 
   BATTLES
-  - A battle occurs in a room if and only if that room has ≥1 hero and ≥1
-    enemy after hero movement. Battles resolve one room at a time.
+  - A battle occurs in a room if and only if that room has ≥1 champion and ≥1
+    enemy after champion movement. Battles resolve one room at a time.
 
 
 --------------------------------------------------------------------------------
@@ -116,117 +113,122 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 --------------------------------------------------------------------------------
 
   TURN ORDER
-  - Heroes act in fixed Prep order (Hero 1 → 2 → 3 → 4: Frostfall, Dustveil,
-    Everglade, Shadowfen). Finish the highlighted hero before the next.
+  - Champions act in fixed Prep order (Champion 1 → 2 → 3 → 4: Frostfall, Dustveil,
+    Everglade, Shadowfen). Finish the highlighted champion before the next.
   - Battle-hand strip (left to right for whoever is in the fight): Frostfall,
     Shadowfen, Dustveil, Everglade.
 
-  PER-HERO TASKS
+  PER-CHAMPION TASKS
   1. Place / Prepare (optional)
-     - Round 1 checklist: "Place New Card". Round 2+: "Prepare Hero".
+     - Round 1 checklist: "Place New Card". Round 2+: "Prepare Champion".
      - New cards sit in Holding. You may place or discard them (if allowed)
        before choosing an action. Empty Holding does not block Prep.
   2. Choose an action
-     - Battle — Pick a destination pawn square within range (see Hero
-       Movement). The hero will fight if enemies share that room after moves.
-       You can use Move + click a gold square, or drag the hero pawn.
+     - Battle — Pick a destination pawn square within range (see Champion
+       Movement). The champion will fight if enemies share that room after moves.
+       You can use Move + click a gold square, or drag the champion pawn.
      - Rest — Stay put; do not fight this round. Only allowed on certain
        floors (see below). Home Floor and Camp can allow a stronger rest
        ("Rest Again" / double idle-rest vitality).
-     - Search — Dig the current pawn square on that hero’s home-realm search
+     - Search — Dig the current pawn square on that champion’s home-realm search
        room (when available). Can yield gems, Barrier Runes, and other finds;
        may yield realm fragments when Realm Rifts are not diverting fragment
        recovery to a rift sigil. Digging the last unsearched square of a
        Hidden Chamber entrance reveals that chamber. Marks the square as
        searched.
-     - Pass — If a hero cannot Rest and cannot usefully Move, they may Pass.
+     - Pass — If a champion cannot Rest and cannot usefully Move, they may Pass.
        Two-way Path, Rotating Path, and Laser Rooms offer Pass instead of Rest.
   3. Shop / Forge (does not replace your action)
-     - While standing on a Shop Floor or Forge Floor, open that hero’s Shop
-       or Forge from the game menu / inventory tabs.
+     - While standing on a Shop or Forge Floor, open that champion’s Shop or
+       Forge from the game menu / inventory tabs.
      - Shop: spend gems on offers; Shop → Sell sells the Holding top card
        (~40% of buy price). Forge: spend forge points to upgrade deck cards.
-       Using them does not replace Battle / Rest / Search.
+       Shop stock/prices and the per-card forge upgrade limit advance with
+       each territory and its dungeon (not with party level). Chests can also
+       raise Max Forge. Using Shop or Forge does not replace Battle / Rest /
+       Search.
 
-  REST — WHERE IT IS ALLOWED (default)
-  - Search rooms, staircases (including locked doors), and sigil rooms.
-  - Special floors: Home Floor, Camp, Shop Floor, Forge Floor.
-  - Two-way Path, Rotating Path, and Laser Rooms do not allow Rest; idle Pass once on that tile, then you must move.
-  - Bugs Floor does not allow Rest.
+  REST — WHERE IT IS ALLOWED
+  - When Restricted Resting is OFF: champions may Rest in any room.
+  - When Restricted Resting is ON: Rest only on Home, Camp, Forge, Shop, and
+    that champion’s own-realm search room.
+  - Two-way Path, Rotating Path, and Laser Rooms use idle Pass (not Rest
+    vitality) once on that tile, then you must move.
+  - Difficulty presets turn Restricted Resting ON at Hard and Nightmare
+    (Easy and Normal leave it OFF). Explore and Defend share this toggle.
 
-  RESTRICTED RESTING (optional Game Rules toggle)
-  - When ON: Rest only on Home, Camp, Forge, Shop, and that hero’s own-realm
-    search room. Other-realm search rooms, stairs, sigil rooms, and all other
-    floors block Rest. When OFF, use the default allowlist above.
-
-  WHEN ALL HEROES HAVE ACTED
-  - The game goes to Hero Movement, then Execution if any battles exist.
+  WHEN ALL CHAMPIONS HAVE ACTED
+  - The game goes to Champion Movement, then Execution if any battles exist.
 
 
 --------------------------------------------------------------------------------
-5. HERO MOVEMENT
+5. CHAMPION MOVEMENT
 --------------------------------------------------------------------------------
 
   MOVEMENT RANGE
   - Starting prep ranges (pawn squares): Hasmere 2, Soren 2, Elowen 3,
     Mordane 3. Cards, orbs, and unlocks can raise range (capped at 8).
-  - Range is path length from the hero’s current pawn square.
+  - Range is path length from the champion’s current pawn square.
 
   VOID CRACKS AND RANGE
   - Range does not extend past a void crack. You may land on the crack itself
     (to clear it). Alternate paths around the crack remain valid.
 
   BLOCKED PAWN SQUARES
-  - Cannot enter a square occupied by another hero or enemy.
+  - Cannot enter a square occupied by another champion or enemy.
   - Cannot enter a crystal-blocked square.
   - Cannot enter a room that already has 4 pawns.
 
   PARTY TETHER
-  - Every hero must stay within 3 playable rooms of every other hero
-    (shortest path through open passages; same room = 0).
-  - Gold highlights omit tether-blocked destinations. Thick yellow border
-    lines show where the tether ends. Resting heroes still count as anchors;
-    heroes who already chose Battle count from their destination.
-  - Defeated heroes respawn within the tether. New enemies spawn only in
-    rooms within the tether of living heroes.
+  - Off on Easy and Normal. On Hard / Nightmare (and Custom when enabled),
+    every champion must stay within the difficulty room count of every other
+    champion (shortest path through open passages; same room = 0).
+  - When on: gold highlights omit tether-blocked destinations. Thick yellow
+    border lines show where the tether ends. Resting champions still count as
+    anchors; champions who already chose Battle count from their destination.
+  - When on: defeated champions respawn within the tether. New enemies spawn
+    only in rooms within the tether of living champions.
 
   MOVEMENT ORDER
-  - Battle heroes move one after another in turn order along the grid.
+  - Battle champions move one after another in turn order along the grid.
   - When you pick a destination, the path taken prefers routes that avoid
     Thorns / Frozen / Lava pawn squares and lit Laser lanes when a safer
-    path exists within that hero’s move range.
+    path exists within that champion’s move range.
 
   EFFECTS ON LANDING / PATH
   - Orb: permanent orb buff (e.g. movement); pedestal removed.
-  - Card pedestal: tier-1 card → that hero’s Holding; pedestal removed.
+  - Card pedestal: tier-1 card → that champion’s Holding; pedestal removed.
   - Sigils / looters: permanent or tournament bonuses (stats, lives, forge,
     gems, keys, etc.) depending on the sigil.
   - Void crack: crossing or landing applies void injury — about 25% of the
-    hero’s base max vitality as a temporary vitality penalty until after the
+    champion’s base max vitality as a temporary vitality penalty until after the
     next battle for participants. Landing clears the crack.
-  - Thorns Floor: −1 vitality per pawn square stepped on or landed on (heroes only).
-  - Frozen Floor: −2 vitality per pawn square stepped on or landed on (heroes only).
-  - Lava Floor: −3 vitality per pawn square stepped on or landed on (heroes only).
-  - Teleport: if all four heroes stand in a teleport room, the party
+  - Frozen Floor (Slagfrost): −1 vitality per pawn square stepped on or landed on (champions only).
+  - Thorns Floor (Stonebark): −2 vitality per pawn square stepped on or landed on (champions only).
+  - Quick Sand (Siltgloom): −3 vitality per pawn square, plus trap rules (ally pull / fatal after 5 rounds).
+  - Marsh Floor (Foulmire): −4 vitality per pawn square stepped on or landed on (champions only).
+  - Lava Floor (Ashwaste): −5 vitality per pawn square stepped on or landed on (champions only).
+  - Teleport: if all four champions stand in a teleport room, the party
     teleports together to the paired room. Partial parties do not teleport.
 
   SPECIAL FLOORS (SUMMARY)
   - Home Floor / Camp — Rest allowed; stronger idle rest.
-  - Shop Floor / Forge Floor — Rest allowed; open Shop / Forge.
+  - Shop Floor — Rest allowed; open Shop.
+  - Forge Floor — Rest allowed; open Forge.
   - Sludge Floor — Prep moves through sludge capped to 1 pawn step.
   - Sprint Floor — ×2 move range while using it.
   - Void Fissure — −10% Focus on attack cards while on it.
   - Magma Fissure — −10% Attack on attack cards while on it.
-  - Quick Sand — Fatal after 5 rounds standing there; respawn never lands back on Quick Sand.
+  - Quick Sand (Siltgloom) — −3 vitality per pawn square; fatal after 5 rounds; respawn never lands back on Quick Sand.
   - Bugs Floor — No Rest; battle Focus locked to 50 (potions still apply).
-  - Thorns / Frozen / Lava — Contact damage per pawn square (heroes only; −1 / −2 / −3).
-  - Two-way Path / Rotating Path / Laser Room — Corridor puzzle rooms. Heroes
+  - Frozen / Thorns / Marsh / Lava — Territory contact damage (Slagfrost −1, Stonebark −2, Foulmire −4, Ashwaste −5). Next-world boards use color variants where available.
+  - Two-way Path / Rotating Path / Laser Room — Corridor puzzle rooms. Champions
     must land in a puzzle room before leaving it. Idle Pass is allowed once
     per stay (no Rest), then you must move. Rotating Path turns 90° each
     round from round 2 (CW or CCW per room). Two-way Path flips lanes and art
     every other round or every two rounds (rolled per room). Laser Rooms
     (dungeons only): wall-to-wall half-room beams cycle on/off by color-coded
-    variant; crossing or standing on a lit beam costs heroes 25% current
+    variant; crossing or standing on a lit beam costs champions 25% current
     vitality (enemies ignore Laser, Thorns, Frozen, and Lava).
   - Barrier Room — Mid-corridor seal into a maze branch; clear with the matching
     Barrier Rune (see §11). Surface only.
@@ -244,18 +246,18 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 --------------------------------------------------------------------------------
 
   WHEN BATTLE STARTS
-  - After hero movement, every room with ≥1 hero and ≥1 enemy battles.
+  - After champion movement, every room with ≥1 champion and ≥1 enemy battles.
     Battles resolve in sequence; the camera may follow each one.
 
   BATTLE TURN ORDER (within one room)
-  - Hero phase: each living hero in the room may act once per battle round
-    (Attack, Block, Heal, or other battle card). Order among heroes can be
+  - Champion phase: each living champion in the room may act once per battle round
+    (Attack, Block, Heal, or other battle card). Order among champions can be
     randomized at battle start. Target by dragging a card onto an enemy, or
     double-click to repeat / default target.
-  - Enemy phase: each living enemy attacks once (typically the hero who last
-    hit them, or another living hero).
-  - Repeat until all enemies are defeated (victory) or all heroes in the room
-    are defeated (defeat: 1 party life per defeated hero).
+  - Enemy phase: each living enemy attacks once (typically the champion who last
+    hit them, or another living champion).
+  - Repeat until all enemies are defeated (victory) or all champions in the room
+    are defeated (defeat: 1 party life per defeated champion).
 
   TARGETING
   - Attack an enemy in the same room. Default double-click target is the
@@ -268,57 +270,57 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 
   HEAL CARDS
   - No clash — no d100 rolls and no damage exchange for that action.
-  - The acting hero regains vitality equal to the Heal card’s heal/vitality
+  - The acting champion regains vitality equal to the Heal card’s heal/vitality
     value (capped by max vitality). The card stays until replaced.
   - Party Heal (party level 23 unlock): same no-clash play, but every living
-    hero in that battle recovers the card’s heal amount (rolled from 70% of
-    the hero’s deck power points).
+    champion in that battle recovers the card’s heal amount (rolled from 70% of
+    the champion’s deck power points).
 
   BLOCK CARDS
-  - Block stance: the hero does not roll to hit; the enemy rolls to hit.
+  - Block stance: the champion does not roll to hit; the enemy rolls to hit.
     Block value reduces incoming damage after enemy crit. Swing direction is
     ignored for Block.
 
   VICTORY ON A ROOM
   - All enemies at ≤0 vitality → battle won → loot choice for participants.
-    Void-crack injury clears for heroes who fought there.
+    Void-crack injury clears for champions who fought there.
 
   DEFEAT ON A ROOM
-  - All heroes at 0 vitality → lose 1 party life per defeated hero; those
-    heroes leave the board and respawn at the next Invasion.
+  - All champions at 0 vitality → lose 1 party life per defeated champion; those
+    champions leave the board and respawn at the next Invasion.
 
 
 --------------------------------------------------------------------------------
 7. COMBAT: CLASH RESOLUTION
 --------------------------------------------------------------------------------
 
-  Applies when the hero uses an Attack (or similar strike) card. Heal does
+  Applies when the champion uses an Attack (or similar strike) card. Heal does
   not clash. Block uses the Block rules in §6.
 
-  Each strike is one clash between one hero and one enemy.
+  Each strike is one clash between one champion and one enemy.
 
   STATS USED
   - Clash attack and focus come from the played battle card (plus overlays
-    such as Battlescar / temporary badges), not from the hero’s sheet
+    such as Battlescar / temporary badges), not from the champion’s sheet
     Attack/Focus alone.
 
   ROLLS
-  - Hero and enemy each roll 1d100 (1–100) once per clash (unless skipped).
+  - Champion and enemy each roll 1d100 (1–100) once per clash (unless skipped).
 
   HIT
-  - Hero hits if hero_roll ≥ (100 − hero clash focus). Example: Focus 70 → need 30+.
+  - Champion hits if champion roll ≥ (100 − champion clash focus). Example: Focus 70 → need 30+.
   - Enemy hits if enemy_roll ≥ (100 − enemy clash focus).
   - Focus ≤ 0 → that side auto-hits (no focus roll).
-  - Dice bonuses add to the hero’s d100 roll (+N).
+  - Dice bonuses add to the champion’s d100 roll (+N).
 
   DAMAGE
   - Each side that hits deals its full clash attack as damage.
   - There is no “difference only” mutual-hit rule.
 
-  CRITICAL STRIKE (hero)
+  CRITICAL STRIKE (champion)
   - From the weapon card’s crit value N only. Roll ≥ (101 − N) is a crit
-    (e.g. N=2 → 99 or 100). On crit hit: hero deals full attack (with crit
-    bonus) and takes 0 damage from that clash.
+    (e.g. N=2 → 99 or 100). On crit hit: champion deals full attack (with crit
+    bonus). Enemy clash replies still resolve normally.
 
   CRITICAL STRIKE (enemy)
   - Optional (run config). If enabled: enemy roll ≥ 96 (default) → enemy
@@ -329,13 +331,14 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - Enemies may show a next-attack arrow (or regular).
   - Attack cards in hand show the clash attack total vs the targeted enemy’s
     next attack card (swing already included). Switching targets updates
-    that number only. A swing-direction badge on the card shows +N or −N
-    when Attack is adjusted (plus badge for cross, minus badge for head-on).
-  - Only these attack adjustments apply (default ±30% of hero attack):
-    - Cross (perpendicular) directions: hero attack +30% for the clash.
-    - Head-on (opposite) directions: hero attack −30% for the clash.
-    - Same direction, or either side regular: base Attack (no swing change).
-  - Enemy attack is never changed by swing. There is no swing focus bonus.
+    that number only. A swing-direction badge on the card shows +N when
+    Attack is adjusted (plus badge for matching the enemy’s direction).
+  - Swing outcomes:
+    - Same direction as the enemy: champion attack +20% for the clash.
+    - Opposite arrows (Up vs Down, or Left vs Right) parry — only leftover
+      Attack gets through after the cancel.
+    - Either side regular (no arrow): base Attack (no swing change).
+  - Both sides can hit on the same clash when dice allow it.
 
   DAMAGE APPLICATION
   - Applied immediately to current vitality. ≤0 → unit defeated.
@@ -343,7 +346,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 
 
 --------------------------------------------------------------------------------
-8. HEROES: STATS AND INVENTORY
+8. CHAMPIONS: STATS AND INVENTORY
 --------------------------------------------------------------------------------
 
   CORE STATS
@@ -353,10 +356,10 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - Range — prep movement in pawn squares.
   - Other: mining/search yield, deck draws, forge points, gems, etc.
 
-  INVENTORY (PER HERO)
-  - Battle hand: exactly 4 playable cards drawn from the deck loadout.
-    Play any card; it is replaced from the next card in line, and the
-    played card goes to the bottom of the loadout.
+  INVENTORY (PER CHAMPION)
+  - Battle hand: exactly 4 playable cards from the deck loadout. The hand
+    stays full — you replace cards; you do not play down to empty slots.
+    When you play a card, another from the loadout takes its place.
   - Deck loadout: starts at 5 slots (typically 4 Attack + 1 Block) and grows
     with Party Level up to 12. Stays full up to unlocked capacity. Arrange
     order outside battle only. Holding top can replace any unlocked loadout
@@ -372,7 +375,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - Block, Heal
   - Ability cards (examples): Critical Strike, Hex, Stun, Curse, Salvage,
     Berserk, Force Field, Hide, Blind, Pierce, Retaliate, Cleanse, potions
-  - Battlescar — penalty overlay on a deck card after a hero falls (all difficulties;
+  - Battlescar — penalty overlay on a deck card after a champion falls (all difficulties;
     unlocks at Zone 4 dungeons / Defend wave 8). That card whiffs in the next battle.
     Cannot be discarded; Salvage can clear it.
   - Cursed — cannot be discarded
@@ -408,16 +411,16 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     Commander 2–4, General/Boss 3–5, Marshal 4–6.
 
   BOARD MOVEMENT STYLES
-  - Pursuit — path toward heroes.
+  - Pursuit — path toward champions.
   - Patrol — pair with the nearest other Patrol (any realm). Pairs move into
-    a room next to a hero only when both can enter or leave together that
+    a room next to a champion only when both can enter or leave together that
     round. A solo Patrol may travel freely to find a partner or stay about
-    2 rooms away from heroes.
+    2 rooms away from champions.
   - Guard — move to the closest Forge, Shop, Home Floor, or Camp. Up to 2
     Guards hold a room (shuffle inside, do not leave). When full, the next
     Guards fill one adjacent overflow room (also cap 2), then other Guard
     room types. A third Guard already in a full room leaves to retarget.
-  - Seeker — path to sigils, void chests, and matching-realm loot bags.
+  - Seeker — path to sigils, chests, and matching-realm loot bags.
     Useful combat buffs empower the enemy party (temp) or that Seeker
     (personal permanent); gems/tokens/score junk are destroyed.
 
@@ -427,7 +430,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     10% and rises (+1% per further spawn, cap 80%).
   - While unknown: no line drops, no line-based board movement (forced
     Pursuit), identity badges redacted. Emotion rim still shows.
-  - First battle with a hero reveals identity permanently.
+  - First battle with a champion reveals identity permanently.
 
   ZONE ENEMY LINES (territory scaling)
   - Deepest opened barrier zone unlocks minion lines cumulatively (Zone 2 is
@@ -458,7 +461,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     · Leviathon — Darkness (board lighting blackout, then multi-round recover)
     · Vizier — Room Swap
     · Ent — Root Wall
-    · Predator — Stalking (hero-room lighting + hunt pressure)
+    · Predator — Stalking (champion-room lighting + hunt pressure)
   - Leave-square drops (Captain+ of that line; last 3 rounds):
     · Golem — Ice Block (blocks the square)
     · Scorpion — Poison (−1 vitality at end of round if still on the square)
@@ -508,7 +511,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   WHAT IT IS
   - Per save party: long-term collection of cards, enemies, rooms,
     and realm fragment puzzles. Open Descent Chronicle from the party /
-    Void Lobby menus (and from the in-game menu when available).
+    Game Lobby menus (and from the in-game menu when available).
   - Touch-to-show: a Chronicle entry only appears after you discover it.
     A brand-new party shows empty collection grids until you find things.
 
@@ -525,7 +528,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 
   DESCENT SCORE AND CHRONICLE RANK
   - Descent Score feeds Chronicle Rank.
-  - Score = sum of your best scores across Void Lobby play options
+  - Score = sum of your best scores across Game Lobby play options
     (every board size × difficulty cell, Explore and Defend where tracked)
     + 100 per Chronicle discovery unit.
   - Discovery units include: each card, enemy, room, and each
@@ -565,10 +568,10 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - Each zone has 1 quest dungeon (Colossal may place a second if the pocket
     fits). Hidden Chambers spawn in the same zone as their stair.
   - Completing every disciple / rift quest in the current zone (not Malakor)
-    grants the next-zone Barrier Rune to the matching-realm hero (Frostfall →
+    grants the next-zone Barrier Rune to the matching-realm champion (Frostfall →
     Hasmere, Dustveil → Soren, Everglade → Elowen, Shadowfen → Mordane). A
-    dialog and Surface quest line tell you to move that hero into the matching
-    Barrier Room. The holder shows a left-side badge. Land that hero in the
+    dialog and Surface quest line tell you to move that champion into the matching
+    Barrier Room. The holder shows a left-side badge. Land that champion in the
     Barrier Room to clear the seal for everyone. Small and the last zone have
     no next-zone rune. Dungeon Search does not yield Barrier Runes.
   - After a seal opens, enemies from that zone may roam into earlier zones.
@@ -585,7 +588,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - Disciple stairs and Realm Rift stairs start locked. Each locked stair has
     a realm key found in a Hidden Chamber (not buried in Surface search while
     Hidden Chambers are active).
-  - Matching-realm hero collects the key; wrong realm gets a notice.
+  - Matching-realm champion collects the key; wrong realm gets a notice.
 
   HIDDEN CHAMBERS
   - One chamber per locked stair, in the same zone as that stair. Entrance =
@@ -607,7 +610,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     stairs / Boss Gate are informational; the first land-in-room briefing
     awards +50 Journey Points (double-click reopen does not).
   - Barrier Rune (Surface): after the last quest in a zone, the matching-realm
-    hero is granted the rune. Tracker: “Hasmere: move to the Frostfall
+    champion is granted the rune. Tracker: “Hasmere: move to the Frostfall
     Barrier Room.” (name and realm follow the holder). Clears when the
     Barrier Room opens.
   - Malakor may show on Surface when artifacts and side quests are done
@@ -634,11 +637,14 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     and counts toward wave clear.
   - Wave N quota: regulars from open Spawners, then a delayed disciple +
     guards pack. Clear all living wave enemies for Wave Complete rewards:
-    Journey Points 200+(N−1)×50, gems 5+(N−1), forge tokens 5+(N−1), +1
-    party life. Between waves, rooms reshuffle and living heroes re-summon
+    Journey Points / score only — 200+(N−1)×50 (no gems, forge tokens, or
+    party lives). Multiwave mid-board clears show an auto-fade title
+    (Wave X complete, points, next wave in M rounds) then continue on the
+    same board. Board-end clears use a rewards dialog, then the staircase /
+    next board. Between boards, rooms reshuffle and living champions re-summon
     at the vortex pads.
-  - Searching does not yield realm fragments in Defend. Party tether and
-    Range boosts use Defend difficulty overlays (see §15).
+  - Searching does not yield realm fragments in Defend. Party tether is off
+    on Defend; Range boosts use Defend difficulty overlays (see §15).
 
   SUMMON ROOM FINALES
   - After a full clear of a disciple / Malakor dungeon, the boss and 3 high-tier
@@ -646,7 +652,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 
   SPAWNER ARTIFACTS (ALWAYS ON)
   - When a Spawner’s residual is spent and every enemy it spawned is dead,
-    an artifact sigil appears in that empty Spawner room. Any hero may recover
+    an artifact sigil appears in that empty Spawner room. Any champion may recover
     (+50 Journey Points per artifact collected).
   - Top bar shows Artifact recovered/required. Required scales with board size
     Spawner quota plus every quest dungeon floor (disciple and Realm Rift) × 3.
@@ -654,7 +660,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     recovered and every assigned side quest is complete; then the full party
     gathers at the gate (vortex art) to descend.
   - In Malakor’s Lair, cleared Spawners award Journey Points instead of
-    artifacts (same Journey Point roll as a void chest score: 20 + 50/100/200).
+    artifacts (same Journey Point roll as a chest score: 20 + 50/100/200).
   - Malakor Scroll proximity-spawns at the Boss Gate (sticky). Defeat Malakor
     (and clear living enemies) to win the tournament.
 
@@ -681,7 +687,7 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 
   SIGILS / LOOTERS / CHESTS
   - Board collectibles (stats, party lives, forge/gem bonuses, keys, glyphs,
-    void chests, loot bags, Spawner artifacts). Many expire after a few rounds
+    chests, loot bags, Spawner artifacts). Many expire after a few rounds
     if ignored (artifacts stay until recovered).
   - Round 1: no open-board round looter/crystal wave. Round 2+: expire old
     items, then new hazards/pickups can appear.
@@ -694,33 +700,34 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 14. BUILD A LABYRINTH (COMING SOON)
 --------------------------------------------------------------------------------
 
-  - Not offered in Void Lobby Play Style today. Explore and Defend use
+  - Not offered in Game Lobby Play Style today. Explore and Defend use
     authored / procedural boards. When Build ships, Prep will gain a Build
     action to place rooms from a shared room deck onto a Home-started maze.
   - Until then, ignore Build toggles in old saves.
 
 
 --------------------------------------------------------------------------------
-15. OPTIONAL / SETUP RULES (VOID LOBBY GAME RULES)
+15. OPTIONAL / SETUP RULES (GAME LOBBY GAME RULES)
 --------------------------------------------------------------------------------
 
-  Difficulty presets and Game Rules in Void Lobby change a run. Meaningful
+  Difficulty presets and Game Rules in Game Lobby change a run. Meaningful
   examples:
 
-  - party_lives — starting lives (Explore Easy 7 / Normal 5 / Hard 5 /
-    Nightmare 3; Defend overlays start at 4)
+  - party_lives — starting lives (all difficulties start at 3; Custom can
+    change 1–15). New territory surfaces top up to 3 if below; dungeons keep
+    current lives. Pickups add to the same pool (no reserve).
   - enemy_overrun_enabled / max_enemies_on_board — enemy cap and life drain
   - enemy_pressure_active — LEGACY (removed from Game Rules); always off. Zone
     pressure under territory scaling owns ranks, lines, leftover, armor,
     double-pulse, specials %, and Unknown Enemies
-  - battlescars_active — Battlescars when heroes fall (on by default for all
+  - battlescars_active — Battlescars when champions fall (on by default for all
     difficulties; unlock beat 8 = Defend wave 8 / Explore Zone 4 dungeons). Overlay makes one deck card whiff
-    for the fallen hero’s next battle, then clears.
+    for the fallen champion’s next battle, then clears.
   - search_affliction_enabled — Search Affliction overlays (master OFF + beat 2)
   - specialty_cards_enabled — Enemy specialty deck cards (master OFF + beat 5)
   - runners_enabled — Runner / Sprinter spawns (master OFF + beats 4 / 9)
   - unknown_enemies_enabled — Unknown Enemy faces (master OFF + beat 7)
-  - enemy_can_crit / crit_enabled — enemy / hero crit gates
+  - enemy_can_crit / crit_enabled — enemy / champion crit gates
   - attack_swing_enabled — directional swing combat
   - enemy_empowered / enemy_emotions — empowerment / annoyance
   - enemy_drops_enabled — Enemy special abilities (line abilities + drops)
@@ -729,11 +736,10 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
   - locked_dungeons_enabled — always on; locked stairs + Hidden Chambers
   - spawners_active_in_rounds / spawner_enemies — Spawner delay / Enemies per Spawner
   - spawner_zone_bonuses_enabled / spawner_zone_bonus — Zone Spawner bonuses / Bonus enemies per zone
-  - party_range_increase — Range boost (flat prep range for all heroes)
+  - party_range_increase — Range boost (flat prep range for all champions)
   - starting_bonus — start with gems / forge tokens
-  - tiered_shop — always on; shop tiers unlock by party level
+  - tiered_shop — always on; shop stock and prices follow territory / dungeon (three price rows)
   - build_labyrinth (+ build limits / build range) — Coming Soon (§14); ignored
-  - restricted_resting — Rest only on Home/Camp/Forge/Shop/own-realm search
   - glyphs_enabled — legacy save flag (always on); quest glyphs are not Chronicle discoveries
   - sparse_rooms — Game Rules; blank Empty Floor fillers after minimums
   - floor_* toggles — which special floors appear
@@ -751,32 +757,30 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
 16. QUICK REFERENCE
 --------------------------------------------------------------------------------
 
-  Entry:           Create Party / Saved Parties → Void Lobby
-  Play Style:      Explore (labyrinth) or Defend (wave arena) — equal peers
-  Party lives:     by difficulty + Play Style; lose 1 on hero defeat,
-                   Explore overrun (if on), or Defend vortex leak
-  Overrun:         Explore: living enemies > board cap → −1 life at round start
-  Hero move:       start 2–3 by class/hero; void crack blocks range past crack
-  Enemy move:      Explore by rank/style; Defend path to vortex (range 1)
+  Entry:           Create Party / Saved Parties → Game Lobby
+  Day-one play:    Defend (vortex wave arena). Explore is not an equal campaign.
+  Party lives:     one shared pool for the whole run; no refill between waves
+                   or lands; lose 1 on champion fall or vortex escape
+  Champion move:   start 2–3 by class/champion; void crack blocks range past crack
+  Enemy move:      path to vortex (range 1)
   Max pawns:       4 per room
-  Party tether:    difficulty / Play Style room count between every pair
-  Battles:         room with ≥1 hero and ≥1 enemy after movement
+  Party tether:    off on Defend (default)
+  Battles:         room with ≥1 champion and ≥1 enemy after movement
   Battle hand:     exactly 4; replace only; ≤1 Heal, ≤1 Block
   Holding:         loot / shop staging; sell Holding top only
   Hit:             d100 ≤ clash focus (focus ≤ 0 = auto-hit)
-  Mutual hit:      full damage each side
-  Hero crit:       card crit N; roll ≥ (101−N) → full damage, 0 to hero
+  Mutual hit:      full damage each side (both can hit)
+  Champion crit:   card crit N; roll ≥ (101−N) → full damage, 0 to champion
   Enemy crit:      if enabled, roll ≥ 96 → ×2 damage
-  Swing:           cross → hero atk +30%; head-on → hero atk −30%
-  Vitality:        persists between rounds; defeated heroes restore on respawn
-  Barriers:        Explore — finish zone quests → rune → Barrier Room
-  Keys:            Hidden Chamber key → unlock disciple / rift stairs
-  Malakor:         Explore — all Spawner artifacts + side quests → Boss Gate
-  Win Explore:     clear living enemies + defeat Malakor
-  Defend:          clear waves; Journey Points; leaks cost lives
-  Lose:            party lives = 0
-  Chronicle:       touch-to-show discoveries; Descent Score = play-option
-                   highs + 100×(discoveries + correctly placed fragments)
+  Swing:           same direction → champion atk +20%; opposite arrows parry
+  Vitality:        persists between rounds; defeated champions restore on respawn
+  Keys:            realm key opens that land’s locked stair
+  Glyphs:          claim at Summon Room; return to the scroll
+  Defend:          clear waves; Score (boast); vortex escapes cost lives
+  Unlock lands:    win on Normal; Easy does not unlock the next land
+  Lose:            party lives = 0 → Game Lobby
+  Chronicle:       touch-to-show discoveries; Descent Score = lobby highs
+                   + 100×(discoveries + correctly placed fragments)
   Puzzle moves:    +5 per fragment found; 1 per grid swap; +5 per win when
                    all pieces found but puzzles unfinished
 
