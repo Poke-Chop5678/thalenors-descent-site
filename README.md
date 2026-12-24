@@ -8,7 +8,7 @@ Typography matches the live UI: **Cinzel Decorative Bold** for display titles, *
 
 ## Live URL
 
-https://poke-chop5678.github.io/thalenors-descent-site/
+https://thalenorsdescent.com/
 
 ## Pages
 
