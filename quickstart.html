@@ -3,23 +3,30 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Quickstart — Thalenor&#x27;s Descent</title>
-	<meta name="description" content="Player guide / quickstart for Thalenor&#x27;s Descent.">
+	<title>Quickstart · Thalenor's Descent</title>
+	<meta name="description" content="Quickstart for Thalenor's Descent, from first launch to a first finished board.">
+	<meta property="og:title" content="Quickstart · Thalenor's Descent">
+	<meta property="og:description" content="Quickstart for Thalenor's Descent, from first launch to a first finished board.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://poke-chop5678.github.io/thalenors-descent-site/assets/images/header-capsule.png">
 	<link rel="icon" href="assets/images/icon.png" type="image/png">
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<header class="site-header">
-		<div class="wrap site-header__inner">
+	<header class="site-header" data-header>
+		<div class="site-header__inner">
 			<a class="brand" href="index.html" aria-label="Thalenor's Descent home">
-				<img src="assets/images/logo.png" alt="Thalenor's Descent" width="220" height="80" decoding="async">
+				<span class="brand__mark">Thalenor's Descent</span>
 			</a>
-
-			<nav class="site-nav" aria-label="Primary">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
 				<a href="index.html">Home</a>
-				<details class="nav-group" open>
+				<details class="nav-group">
 					<summary aria-current="page">Guides</summary>
 					<div class="nav-group__menu">
 						<a href="how-to-play.html">How to Play</a>
@@ -32,153 +39,121 @@
 				<a href="about.html">About</a>
 				<a class="nav-cta" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">Wishlist</a>
 			</nav>
-
 		</div>
 	</header>
 
 	<main id="main">
-		<div class="wrap page-hero">
-			<p class="kicker">Player guide</p>
-			<h1>Quickstart</h1>
-			<p>Get from first launch to a solid first tournament. For edge cases, see the <a href="rulebook.html">Rulebook</a>.</p>
-			<p class="doc-actions"><a class="btn ghost" href="docs/PLAYER_GUIDE.txt" download>Download PLAYER_GUIDE.txt</a></p>
-		</div>
+		<section class="page-hero">
+			<img class="page-hero__art" src="assets/images/screenshots/shot-07.jpg?v=20261224" alt="" width="1600" height="900" decoding="async">
+			<div class="page-hero__shade" aria-hidden="true"></div>
+			<div class="wrap">
+				<p class="kicker">Player guide</p>
+				<h1>Quickstart</h1>
+				<p>From first launch through a first finished board. For the full rules, see the <a href="rulebook.html">Rulebook</a>.</p>
+				<p class="doc-actions"><a class="btn ghost" href="docs/PLAYER_GUIDE.txt" download>Download the player guide</a></p>
+			</div>
+		</section>
 		<div class="wrap doc-page">
 			<article class="doc-article">
-<p>For full rules and edge cases, see PLAYERS_RULEBOOK.txt. This guide gets you from first launch to a solid first run.</p>
-<h2>QUICKSTART — Get Playing in Minutes</h2>
-<ol>
-<li><strong>START A RUN</strong> — From the main menu: Create New Party (or open Saved Parties), then Enter the Void. That opens the Game Lobby — the hub for every run. In Game Lobby pick a land, set difficulty and Game Rules, then Start New Run, Continue Run, or Multiplayer. Before a new run, Choose Your Champions: pick avatar, class, and name for each realm (or Generate Random).</li>
-<li><strong>WHAT YOU PLAY — DEFEND</strong><ul><li>You Defend. Four heroes guard a hole in the center of the board (the vortex). Enemies walk toward it. Stop them before they fall in.</li><li>Clear four waves to win the board. Win on Normal to open the next land. Easy is practice — a win on Easy does not open the next land.</li><li>Score is your boast for this run and the high-score list. Getting stronger comes from Forge, cards, and kit — not from Score.</li></ul></li>
-<li><strong>EACH ROUND HAS THREE THINGS YOU CONTROL</strong></li>
-</ol>
-<p class="doc-letter"><strong>A. PREP (Selection)</strong></p>
-<ul>
-<li>For each highlighted champion:<ol><li>Optionally place Holding cards into Deck slots. Battlescars and Cursed cards cannot be discarded.</li><li>Choose an action:<ul><li><strong>BATTLE</strong>: Pick a gold-highlighted destination (click or drag the champion). They fight if enemies share that room after moves.</li><li><strong>REST</strong>: Stay put (only on allowed floors; see Rulebook).</li><li><strong>SEARCH</strong>: Dig your home-realm search square when available.</li><li><strong>On Shop / Forge floors</strong>: open Shop or Forge from the menu without replacing your Prep action.</li></ul></li></ol></li>
-</ul>
-<p class="doc-letter"><strong>B. CHAMPION MOVEMENT</strong></p>
-<ul>
-<li>Battle champions move. Landing on orbs, card pedestals, or sigils collects them. Crossing a void crack injures vitality until after the next battle; landing on the crack clears it.</li>
-</ul>
-<p class="doc-letter"><strong>C. BATTLES</strong></p>
-<ul>
-<li>Every room with champions and enemies battles. Drag a battle card onto an enemy (or double-click). Each champion acts once per battle round.</li>
-<li>Read the card beside the enemy before you play. Both sides can hit. Matching swing arrows hit harder. Opposite arrows parry — only leftover Attack gets through. You keep a full battle hand; you replace cards, you do not play down to empty slots.</li>
-<li>If a champion falls in that fight, the party loses 1 life.</li>
-</ul>
-<ol>
-<li><strong>WIN AND LOSE</strong><ul><li>Party lives are one shared number on the top bar for the whole run. They do not refill between waves or lands. Pickups can add lives.</li><li>Lose 1 when a champion falls in battle, or when an enemy reaches the vortex and escapes into Thalenor.</li><li>Clear each wave for rewards and Score. At 0 lives, choose REATTEMPT BOARD (restart this Surface or Dungeon board from wave 1 of that board; lives refill for the new attempt) or GAME LOBBY (end the run). High scores are tracked per saved party, land, and difficulty.</li></ul></li>
-</ol>
-<p>That’s enough to play. Read below when you want more confidence.</p>
-<h2>Understanding the Flow</h2>
-<h3>GAME LOBBY</h3>
-<p>Create Party / Saved Parties → Enter the Void → Game Lobby. Pick a land, difficulty, and Game Rules. Start New Run, Continue Run, or Multiplayer. Classes and kits follow the class you pick in Choose Your Champions (Warrior, Assassin, Archer, Wizard) — not the realm corner alone.</p>
-<h3>ROUND LOOP</h3>
-<p class="doc-flow-label"><strong>Invasion (round start)</strong></p>
-<p class="doc-flow">→ Titles; defeated champions respawn; enemies move; new spawns; pickups/hazards expire or appear (from round 2+).</p>
-<p>Enemies path toward the vortex; Scavengers may steal search loot on the way.</p>
-<p class="doc-flow-label"><strong>Prep</strong></p>
-<p class="doc-flow">→ Place Holding cards if you want, then Battle / Rest / Search.</p>
-<p class="doc-flow-label"><strong>Champion movement</strong></p>
-<p class="doc-flow">→ Battle champions move; collect pickups; floor hazards apply.</p>
-<p class="doc-flow-label"><strong>Battles</strong></p>
-<p class="doc-flow">→ One room at a time until cleared or your champions fall.</p>
-<p class="doc-flow-label"><strong>After each battle</strong></p>
-<p class="doc-flow">→ Summary, then loot for champions who fought.</p>
-<p class="doc-flow-label"><strong>Cleanup</strong></p>
-<p class="doc-flow">→ Next round begins with Invasion.</p>
-<p>When the wave roster is clear, Wave Complete rewards play, then the board reshuffles for the next wave.</p>
-<p>Plan in Prep: who fights where, who rests, who searches. Keep party lives up by guarding the vortex and winning fights.</p>
-<h2>Prep Phase — What to Do and Why</h2>
-<ul>
-<li>One champion at a time. Finish that champion before the next is selected. Prep order follows the four realms (Frostfall, Dustveil, Everglade, Shadowfen). Battle hands line up Frostfall, Shadowfen, Dustveil, Everglade.</li>
-<li><strong>Holding</strong>: new cards and shop buys wait here. Place into deck loadout, Stat Cards, modifiers, Extra, or discard (if allowed). The battle hand always shows 4 playable cards from your loadout — keep it full (replace only; never leave an empty battle slot). Shop → Sell sells the Holding top card for gems; you cannot sell from the battle loadout.</li>
-<li>Battle vs Rest vs Search:<ul><li><strong>Battle</strong>: move and fight. Gold = reachable (range, voids, crystals, full rooms, and party tether all matter).</li><li><strong>Rest: recover without fighting</strong> — only on allowed floors.</li><li><strong>Search</strong>: dig your home search room for gems and finds (and fragments when not diverted to a Realm Rift).</li></ul></li>
-<li><strong>Shop / Forge</strong>: stand on the floor, open the tab, spend gems / forge points. Does not replace your Prep choice. In Defend, buys/upgrades open during Wave Prep (top bar Wave Prep · N; Shop/Forge Open) and close during the Wave.</li>
-<li>Click a champion to focus the camera; click again to zoom out. In Prep, selecting a champion can enter move mode for a Battle destination.</li>
-</ul>
-<h2>Movement and the Board</h2>
-<ul>
-<li>Gold highlights = valid destinations.</li>
-<li>Void cracks block range past them; you can land on the crack to clear it (and take void injury until after the next battle).</li>
-<li>Crystals block a single square. Rooms hold at most 4 pawns.</li>
-<li><strong>Party tether</strong>: stay within the tether distance of every other champion (difficulty can change the room count). Yellow border lines show the tether edge.</li>
-<li>Walls stay for the run; between waves, some rooms reshuffle while you regroup at the vortex.</li>
-<li><strong>Special floors matter</strong>: Thorns hurt as you step; Sprint boosts range; Sludge slows; Bugs locks focus; Quick Sand is deadly if you linger; teleports move the whole party when all four stand together.</li>
-</ul>
-<h2>Keys and Glyphs (when those rooms appear)</h2>
-<ul>
-<li>A realm key opens that land’s locked stair. Hidden Chambers can hold keys.</li>
-<li>A glyph waits in the Summon Room after you clear a rift or disciple path. Carry it back to the scroll. Glyphs are tools for that land’s story, not vague random loot.</li>
-</ul>
-<h2>Defend — Waves and the Vortex</h2>
-<ul>
-<li><strong>Wave Prep vs Wave</strong>: before enemies spawn (and between waves) the top bar shows Wave Prep · N — Rest, Shop, and Forge then. When grace ends, Enemies are coming! starts the Wave.</li>
-<li>Enemies spawn from open Spawners toward a wave quota, then a disciple pack arrives after a short countdown. Clear every living wave enemy (an enemy that reaches the vortex escapes into Thalenor — they leave the roster but cost a party life).</li>
-<li>Wave Complete grants Score only (200+(N−1)×50). Score does not level the party — Vitality and Deck Power come from chests/finds. Mid-board multiwave clears use an auto-fade title (points + Wave Prep countdown); board-end clears use a rewards dialog, then stairs / next board.</li>
-<li><strong>Guard the vortex</strong>: fight on the path to it; do not let enemies walk through into Thalenor.</li>
-<li><strong>Scavengers steal from search rooms before fleeing</strong> — clear them or lose finds.</li>
-</ul>
-<h2>Battles — How to Fight</h2>
-<ul>
-<li>Drag a battle card onto an enemy, or double-click to repeat / default to the strongest attacker. Each champion acts once per battle round.</li>
-<li>Read the enemy’s next card (shown beside them) before you play.</li>
-<li>Directional swings:<ul><li>Arrow on your card = directional; no arrow = regular.</li><li>Enemy arrow = their next swing.</li><li><strong>Same direction as the enemy</strong>: your attack gets +20%.</li><li>Opposite arrows (Up vs Down, or Left vs Right) parry — only leftover Attack gets through.</li></ul></li>
-<li>Both sides can hit on the same clash.</li>
-<li><strong>Dice</strong>: each side rolls 1–100. Roll ≥ (100 − Focus) = hit (Focus 70 → need 30+). Dice bonuses are +N on your roll. If both hit, both deal full attack damage. Champion crits (from the card) deal full damage and take none that clash.</li>
-<li><strong>Heal</strong>: restores the acting champion’s vitality with no clash. Block: you don’t roll to hit; you reduce incoming damage. At most one Heal and one Block in the hand of four.</li>
-<li>Clear the room for loot. Each champion who falls costs 1 party life. Those champions respawn next Invasion.</li>
-<li>Captain+ enemies may use line specials (blink, darkness, stalking, etc.) or leave floor drops (ice, poison, spores, blight). Some board enemies appear as Unknown until you battle them. Disciples and Malakor can borrow unlocked specialties. Charged and Free Attacks can appear as you level; class specialty attacks unlock later in the Chronicle.</li>
-</ul>
-<h2>Staying Alive</h2>
-<ul>
-<li>Check the top bar for your shared party lives. Lose 1 when a champion falls in battle, or when an enemy reaches the vortex. Lives do not refill between waves or lands.</li>
-<li>Vitality persists between rounds. Rest and Heal matter. Defeated champions come back next Invasion with restored vitality.</li>
-<li>Prioritize threats near the vortex over distant side fights.</li>
-<li><strong>Use void cracks carefully</strong>: clear them when you must, but expect injury.</li>
-</ul>
-<h2>Rewards and Progression</h2>
-<ul>
-<li>After a won battle, choose loot → Holding → place it in Prep.</li>
-<li>Orbs and sigils grant lasting or tournament-scoped bonuses. Card pedestals give a tier-1 card to Holding.</li>
-<li>Keep a full deck loadout (starts at 5, grows toward 12) and a strong 4-card battle hand. Use Forge to upgrade cards and Shop to spend gems when you can reach them. Sell only from Holding top.</li>
-<li>Saved parties keep Chronicle progress and Continue Run state. Many in-run bonuses reset when a new tournament / wave sequence begins; meta upgrades and unlocks can persist across runs.</li>
-<li>Restricted Resting and other toggles live under Game Rules in Game Lobby (and difficulty presets), not a separate game mode.</li>
-</ul>
-<h2>Descent Chronicle (save meta)</h2>
-<ul>
-<li>Each party save has a Descent Chronicle: glyphs, cards, enemies, rooms, and four realm fragment puzzles. Nothing shows until you discover it.</li>
-<li><strong>Discover by playing</strong>: battle cards and enemies, enter rooms, collect glyphs and fragment pieces. Each discovery adds 100 to Descent Score.</li>
-<li>Descent Score also sums your best Game Lobby scores for every land × difficulty option. Putting a fragment in its correct puzzle slot adds another 100.</li>
-<li><strong>Fragments tab</strong>: pick a realm, then spend shared Puzzle moves (1 per swap) to unscramble the grid. Finding a piece grants +5 moves. When every piece is found but puzzles remain unsolved, each won game grants +5 more.</li>
-<li>Open Chronicle from the party / Game Lobby menus (or in-game menu when shown).</li>
-</ul>
-<h2>Tips for the Whole Game</h2>
-<ul>
-<li>Plan in Prep so nobody is stranded alone against a packed room.</li>
-<li>Read the enemy’s next card. Prefer matching swing arrows for the +20% Attack bonus; opposite arrows parry.</li>
-<li>One action per champion per battle round: finishing a threat before it acts often saves more lives than a greedy trade.</li>
-<li>Keep a champion near the vortex path; an escape into Thalenor costs a life.</li>
-<li>A realm key opens that land’s locked stair. The glyph is a board tool — claim it at the Summon Room and return it to the scroll.</li>
-<li>When in doubt, open PLAYERS_RULEBOOK.txt for exact numbers and edge cases.</li>
-</ul>
-</article>
+				<p>This is the short guide for the current game. The download is the same text that ships with the build.</p>
+
+				<h2>Get playing</h2>
+				<ol>
+					<li>
+						<strong>Start a run.</strong>
+						From the main menu, create a new party or open Saved Parties. Enter the Game Lobby.
+						Pick a land, set difficulty and Game Rules, then Start New Run, Continue Run, or Multiplayer.
+						Before a new run, Choose Your Champions: pick class and name for Blue, Gold, Purple, and Green, or Generate Random.
+					</li>
+					<li>
+						<strong>What you play.</strong>
+						Four champions defend a hole in the center of the board. Enemies walk toward the vortex. Stop them before they fall in.
+						Clear the waves to win the board. Win a land on Normal to open the next land. Easy is practice.
+						Score is the mark for this run and the high-score list. The party grows from the Forge, cards, and kit.
+					</li>
+					<li>
+						<strong>Each round has three things you control.</strong>
+					</li>
+				</ol>
+
+				<h3>Prep</h3>
+				<ul>
+					<li>For each champion, optionally place Holding cards into Deck slots. Battlescars and Cursed cards stay.</li>
+					<li><strong>Battle:</strong> pick a gold-highlighted destination. They fight if enemies share that room after moves.</li>
+					<li><strong>Rest:</strong> stay put and recover Vitality, on allowed floors.</li>
+					<li><strong>Search:</strong> dig a search room when it is available.</li>
+					<li>On Shop or Forge floors, open Shop or Forge from the menu. That does not replace the Prep action.</li>
+					<li>In Defend, Shop and Forge open during Wave Prep and close when the Wave starts.</li>
+				</ul>
+
+				<h3>Champion movement</h3>
+				<ul>
+					<li>Battle champions move. Landing on orbs, card pedestals, or sigils collects them.</li>
+					<li>Crossing a void crack injures Vitality until after the next battle. Landing on the crack clears it.</li>
+				</ul>
+
+				<h3>Battles</h3>
+				<ul>
+					<li>Every room with champions and enemies battles. Play a battle card on an enemy. Each champion acts once per battle round.</li>
+					<li>Read the card beside the enemy before you play. Both sides can hit.</li>
+					<li>Opposite swing arrows parry. Only leftover Attack gets through.</li>
+					<li>The battle hand stays full. Play a card and the next card from the Deck fills that slot.</li>
+					<li>If a champion falls in that fight, the party loses 1 life.</li>
+				</ul>
+
+				<h3>Win and lose</h3>
+				<ul>
+					<li>Party lives are one shared number for the whole run. They do not refill between waves or lands. Pickups can add lives.</li>
+					<li>Lose 1 when a champion falls in battle, or when an enemy reaches the vortex and escapes into Thalenor.</li>
+					<li>Clear each wave for Score. At 0 lives, choose Reattempt Board or Game Lobby.</li>
+					<li>High scores are tracked per saved party, land, and difficulty.</li>
+				</ul>
+
+				<h2>How a run moves</h2>
+				<h3>Game Lobby</h3>
+				<p>
+					Create Party or Saved Parties, then Game Lobby. Pick a land, difficulty, and Game Rules.
+					Classes and kits follow the class you pick: Warrior, Assassin, Archer, Wizard, Cleric, or Bard.
+				</p>
+				<h3>Round loop</h3>
+				<p class="doc-flow-label"><strong>Invasion</strong></p>
+				<p class="doc-flow">Titles play. Defeated champions respawn. Enemies move toward the vortex. New enemies spawn. Pickups and hazards expire or appear from round 2.</p>
+				<p class="doc-flow-label"><strong>Prep</strong></p>
+				<p class="doc-flow">Place Holding cards if you want, then Battle, Rest, or Search.</p>
+				<p class="doc-flow-label"><strong>Champion movement</strong></p>
+				<p class="doc-flow">Battle champions move. Collect pickups. Floor hazards apply.</p>
+				<p class="doc-flow-label"><strong>Battles</strong></p>
+				<p class="doc-flow">One room at a time until the room is clear or your champions fall. Then loot for champions who fought.</p>
+				<p class="doc-flow-label"><strong>Cleanup</strong></p>
+				<p class="doc-flow">The next Invasion begins. When the wave roster is clear, Wave Complete plays, then the board reshuffles for the next wave.</p>
+
+				<h2>Staying alive</h2>
+				<ul>
+					<li>Check the top bar for shared party lives.</li>
+					<li>Vitality persists between rounds. Rest and Heal matter.</li>
+					<li>Defeated champions return next Invasion with restored Vitality.</li>
+					<li>Prioritize threats near the vortex over distant side fights.</li>
+					<li>Scavengers steal from search rooms. Clear them or lose finds.</li>
+				</ul>
+			</article>
 		</div>
 	</main>
 
-
 	<footer class="site-footer">
-		<nav aria-label="Footer">
-			<a href="index.html">Home</a>
-			<a href="how-to-play.html">How to Play</a>
-			<a href="quickstart.html">Quickstart</a>
-			<a href="rulebook.html">Rulebook</a>
-			<a href="hints.html">Hints</a>
-			<a href="updates.html">Updates</a>
-			<a href="about.html">About</a>
-		</nav>
-		<p>Thalenor's Descent</p>
+		<div class="wrap site-footer__inner">
+			<p class="site-footer__brand">Thalenor's Descent</p>
+			<nav aria-label="Footer">
+				<a href="index.html">Home</a>
+				<a href="how-to-play.html">How to Play</a>
+				<a href="quickstart.html">Quickstart</a>
+				<a href="rulebook.html">Rulebook</a>
+				<a href="hints.html">Hints</a>
+				<a href="updates.html">Updates</a>
+				<a href="about.html">About</a>
+			</nav>
+			<p class="fine">Four champions. Hold the vortex. Coming to Steam.</p>
+		</div>
 	</footer>
-
+	<script src="site.js" defer></script>
 </body>
 </html>

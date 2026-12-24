@@ -1,8 +1,8 @@
-shot-01.jpg	Defend board with corner hero cards, wave HUD, and living tiles
-shot-02.jpg	Hero deck view with Holding slot and battle cards
-shot-03.jpg	Dungeon board under mist with pillars and party UI
-shot-04.jpg	Shop offers with Tier I cards, gems, and Holding
-shot-05.jpg	Party on the Void board during Prep and movement
-shot-06.jpg	Defend wave arena centered on the vortex
-shot-07.jpg	Wide board view with shops, hazards, and realm heroes
-shot-08.jpg	Close board view — heroes, enemies, and a glowing vortex room
+shot-01.jpg	Kaltor's Vault dungeon battle beside the glowing vortex
+shot-02.jpg	Champion deck view showing Hand, Queue, and Holding slots
+shot-03.jpg	The Forge screen for spending Forge Tokens on card upgrades
+shot-04.jpg	The Shop screen with Tier I to III cards for sale
+shot-05.jpg	Highlands board during Prep with champions positioned near the vortex
+shot-06.jpg	Highlands wave arena centered on the glowing vortex
+shot-07.jpg	Wide view of Kaltor's Vault dungeon shrouded in mist
+shot-08.jpg	Highlands room battle right outside the glowing vortex

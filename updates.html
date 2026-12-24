@@ -5,18 +5,26 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Updates · Thalenor's Descent</title>
 	<meta name="description" content="Patch notes and development updates for Thalenor's Descent.">
+	<meta property="og:title" content="Updates · Thalenor's Descent">
+	<meta property="og:description" content="Patch notes and development updates for Thalenor's Descent.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://poke-chop5678.github.io/thalenors-descent-site/assets/images/header-capsule.png">
 	<link rel="icon" href="assets/images/icon.png" type="image/png">
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<header class="site-header">
-		<div class="wrap site-header__inner">
+	<header class="site-header" data-header>
+		<div class="site-header__inner">
 			<a class="brand" href="index.html" aria-label="Thalenor's Descent home">
-				<img src="assets/images/logo.png" alt="Thalenor's Descent" width="220" height="80" decoding="async">
+				<span class="brand__mark">Thalenor's Descent</span>
 			</a>
-			<nav class="site-nav" aria-label="Primary">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
 				<a href="index.html">Home</a>
 				<details class="nav-group">
 					<summary>Guides</summary>
@@ -35,40 +43,39 @@
 	</header>
 
 	<main id="main">
-		<div class="wrap page-hero">
-			<p class="kicker">Dev log</p>
-			<h1>Game Updates</h1>
-			<p>News from the board. New entries land here when a playtest build or store milestone ships.</p>
-		</div>
+		<section class="page-hero">
+			<img class="page-hero__art" src="assets/images/screenshots/shot-07.jpg?v=20261224" alt="" width="1600" height="900" decoding="async">
+			<div class="page-hero__shade" aria-hidden="true"></div>
+			<div class="wrap">
+				<p class="kicker">News</p>
+				<h1>Updates</h1>
+				<p>Patch notes from the current build and ongoing Steam playtests.</p>
+			</div>
+		</section>
 
 		<div class="wrap content-stack">
 			<section>
 				<article class="update-item">
-					<p class="meta">In progress · Steam</p>
-					<h3>Steam playtest &amp; store prep</h3>
+					<p class="meta">Current build · 0.0.5.6</p>
+					<h3>Hold the rift</h3>
 					<p>
-						Closed Steam playtesting is underway while the public store page for
-						<em>Thalenor's Descent</em> is prepared.
-						Wishlist when the listing goes live.
+						Four champions battle across five lands, from the frozen Highlands to the ashes of Cinders and Malakor's Lair.
 					</p>
-				</article>
-				<article class="update-item">
-					<p class="meta">Featured systems</p>
-					<h3>What we're polishing</h3>
 					<ul>
-						<li>Game Lobby: difficulty, Game Rules, Start / Continue / Multiplayer</li>
-						<li>Vortex defense on named lands: clear waves, stop leaks, chase high scores</li>
-						<li>Choose Your Champions: class kit preview, names, and specialty before a new run</li>
-						<li>Steam co-op: invite friends, split the party, readable full-hand clashes</li>
-						<li>Wipe rematch: reattempt this board from the start, or return to the Lobby</li>
+						<li>Pick a land, difficulty, and Game Rules, then jump in solo or with friends</li>
+						<li>Wave Prep, then a live wave closing in on the center vortex</li>
+						<li>Enemies telegraph their next card, and your battle hand stays full</li>
+						<li>Six classes, custom names, and signature specialty attacks</li>
+						<li>Steam co-op: invite friends and split the four seats</li>
+						<li>Retry a failed board right away without losing your party</li>
 					</ul>
 				</article>
 				<article class="update-item">
-					<p class="meta">Site</p>
-					<h3>Landing page aligned to the store pitch</h3>
+					<p class="meta">In progress · Steam</p>
+					<h3>Playtest and launch prep</h3>
 					<p>
-						This site matches what you will see on Steam: four champions, one rift, keep the horde out of the vortex.
-						More screenshots and a trailer will land here as the store page opens.
+						Closed Steam playtesting is underway as we tune balance, pacing, and co-op.
+						Wishlist Thalenor's Descent on Steam to follow development.
 					</p>
 				</article>
 			</section>
@@ -76,16 +83,20 @@
 	</main>
 
 	<footer class="site-footer">
-		<nav aria-label="Footer">
-			<a href="index.html">Home</a>
-			<a href="how-to-play.html">How to Play</a>
-			<a href="quickstart.html">Quickstart</a>
-			<a href="rulebook.html">Rulebook</a>
-			<a href="hints.html">Hints</a>
-			<a href="updates.html">Updates</a>
-			<a href="about.html">About</a>
-		</nav>
-		<p>Thalenor's Descent</p>
+		<div class="wrap site-footer__inner">
+			<p class="site-footer__brand">Thalenor's Descent</p>
+			<nav aria-label="Footer">
+				<a href="index.html">Home</a>
+				<a href="how-to-play.html">How to Play</a>
+				<a href="quickstart.html">Quickstart</a>
+				<a href="rulebook.html">Rulebook</a>
+				<a href="hints.html">Hints</a>
+				<a href="updates.html">Updates</a>
+				<a href="about.html">About</a>
+			</nav>
+			<p class="fine">Four champions. Hold the vortex. Coming to Steam.</p>
+		</div>
 	</footer>
+	<script src="site.js" defer></script>
 </body>
 </html>

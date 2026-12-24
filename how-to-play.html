@@ -4,21 +4,29 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>How to Play · Thalenor's Descent</title>
-	<meta name="description" content="Guides for Thalenor's Descent: overview, Quickstart, and full Players Rulebook.">
+	<meta name="description" content="Guides for Thalenor's Descent: overview, Quickstart, Rulebook, and Hints.">
+	<meta property="og:title" content="How to Play · Thalenor's Descent">
+	<meta property="og:description" content="Guides for Thalenor's Descent: overview, Quickstart, Rulebook, and Hints.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://poke-chop5678.github.io/thalenors-descent-site/assets/images/header-capsule.png">
 	<link rel="icon" href="assets/images/icon.png" type="image/png">
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<header class="site-header">
-		<div class="wrap site-header__inner">
+	<header class="site-header" data-header>
+		<div class="site-header__inner">
 			<a class="brand" href="index.html" aria-label="Thalenor's Descent home">
-				<img src="assets/images/logo.png" alt="Thalenor's Descent" width="220" height="80" decoding="async">
+				<span class="brand__mark">Thalenor's Descent</span>
 			</a>
-			<nav class="site-nav" aria-label="Primary">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
 				<a href="index.html">Home</a>
-				<details class="nav-group" open>
+				<details class="nav-group">
 					<summary aria-current="page">Guides</summary>
 					<div class="nav-group__menu">
 						<a href="how-to-play.html" aria-current="page">How to Play</a>
@@ -35,74 +43,82 @@
 	</header>
 
 	<main id="main">
-		<div class="wrap page-hero">
-			<p class="kicker">Player guides</p>
-			<h1>How to Play</h1>
-			<p>
-				Start from the Game Lobby, pick a land, and learn on the live board with in-game tips.
-				Use the guides below when you want the written Quickstart or full Rulebook.
-			</p>
-		</div>
+		<section class="page-hero">
+			<img class="page-hero__art" src="assets/images/screenshots/shot-07.jpg?v=20261224" alt="" width="1600" height="900" decoding="async">
+			<div class="page-hero__shade" aria-hidden="true"></div>
+			<div class="wrap">
+				<p class="kicker">Guides</p>
+				<h1>How to Play</h1>
+				<p>
+					The game teaches the first run with Game Tips on the board.
+					Come here when you want the short start, the full rules, or a few reminders.
+				</p>
+			</div>
+		</section>
 
 		<div class="wrap content-stack">
 			<section>
-				<h2>Official docs</h2>
+				<h2>Where to start</h2>
 				<ul class="doc-links">
 					<li>
 						<a href="quickstart.html">
 							<h3>Quickstart</h3>
-							<p>Player guide: Game Lobby to a solid first sitting on the vortex.</p>
+							<p>From first launch through a first finished board.</p>
 						</a>
 					</li>
 					<li>
 						<a href="rulebook.html">
 							<h3>Players Rulebook</h3>
-							<p>Full rules: Prep, battles, named lands, Score, and Game Rules.</p>
+							<p>Prep, waves, fights, lives, score, and Game Rules.</p>
 						</a>
 					</li>
 					<li>
 						<a href="hints.html">
 							<h3>Hints</h3>
-							<p>Short tips from the in-game tutorials. Light on spoilers.</p>
+							<p>Short tips from the in-game tutorials.</p>
 						</a>
 					</li>
 				</ul>
 			</section>
 
 			<section>
-				<h2>At a glance</h2>
+				<h2>The short version</h2>
 				<ul>
-					<li><strong>Entry:</strong> Create Party / Saved Parties → Game Lobby. Pick a destination, difficulty, and Game Rules, then Start New Run.</li>
-					<li><strong>Win a board:</strong> clear the waves while guarding the vortex so enemies cannot escape into Thalenor. Then continue to the next land, chase a high score, or return to the Lobby.</li>
-					<li><strong>Lose:</strong> party lives reach 0. A champion falling in battle costs a life. An enemy reaching the vortex costs a life. At 0 you can reattempt this board from the start, or return to the Game Lobby.</li>
-					<li><strong>Between waves:</strong> Rest, Search, Shop, and Forge in Wave Prep. Place champions to block paths to the vortex.</li>
-					<li><strong>Battle hand:</strong> full hand up to unlocked size. Replace only. Never leave empty slots. New cards wait in Holding.</li>
-					<li><strong>Clash:</strong> see the enemy's next card, then commit. Matching swing arrows boost Attack. Opposite arrows can parry.</li>
+					<li><strong>Start:</strong> Create a party or open Saved Parties, then enter the Game Lobby. Pick a land, difficulty, and Game Rules, then Start New Run.</li>
+					<li><strong>Win a board:</strong> Clear the waves and keep enemies out of the vortex. Win a land on Normal to open the next land. Easy is for practice.</li>
+					<li><strong>Lose:</strong> Party lives hit 0. A champion falling in battle costs a life. An enemy reaching the vortex costs a life. At 0 you can retry the board or return to the Game Lobby.</li>
+					<li><strong>Prep:</strong> Rest, Search, Shop, and Forge. Place champions on the paths that lead to the vortex.</li>
+					<li><strong>Battle hand:</strong> Keep the hand full. Replace cards. New cards wait in Holding.</li>
+					<li><strong>Fight:</strong> See the enemy's next card, then play. Opposite swing arrows cancel. The matching direction still hits through Levitate, Duck, or Dodge.</li>
 				</ul>
 			</section>
 
 			<section>
 				<h2>Downloads</h2>
-				<p>Plain-text copies of the same documents shipping with the game:</p>
+				<p>The same guides also ship with the game as text files:</p>
 				<ul>
-					<li><a href="docs/PLAYER_GUIDE.txt" download>PLAYER_GUIDE.txt</a></li>
-					<li><a href="docs/PLAYERS_RULEBOOK.txt" download>PLAYERS_RULEBOOK.txt</a></li>
+					<li><a href="docs/PLAYER_GUIDE.txt" download>Player guide</a></li>
+					<li><a href="docs/PLAYERS_RULEBOOK.txt" download>Players rulebook</a></li>
 				</ul>
 			</section>
 		</div>
 	</main>
 
 	<footer class="site-footer">
-		<nav aria-label="Footer">
-			<a href="index.html">Home</a>
-			<a href="how-to-play.html">How to Play</a>
-			<a href="quickstart.html">Quickstart</a>
-			<a href="rulebook.html">Rulebook</a>
-			<a href="hints.html">Hints</a>
-			<a href="updates.html">Updates</a>
-			<a href="about.html">About</a>
-		</nav>
-		<p>Thalenor's Descent</p>
+		<div class="wrap site-footer__inner">
+			<p class="site-footer__brand">Thalenor's Descent</p>
+			<nav aria-label="Footer">
+				<a href="index.html">Home</a>
+				<a href="how-to-play.html">How to Play</a>
+				<a href="quickstart.html">Quickstart</a>
+				<a href="rulebook.html">Rulebook</a>
+				<a href="hints.html">Hints</a>
+				<a href="updates.html">Updates</a>
+				<a href="about.html">About</a>
+			</nav>
+			<p class="fine">Four champions. Hold the vortex. Coming to Steam.</p>
+		</div>
 	</footer>
+	<script src="site.js" defer></script>
 </body>
 </html>

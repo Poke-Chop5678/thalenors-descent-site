@@ -4,21 +4,29 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Hints · Thalenor's Descent</title>
-	<meta name="description" content="Practical tips for Thalenor's Descent: early stats, battle, shop, forge, and deck management.">
+	<meta name="description" content="Practical tips for Thalenor's Descent: stats, battle, Shop, Forge, and the vortex.">
+	<meta property="og:title" content="Hints · Thalenor's Descent">
+	<meta property="og:description" content="Practical tips for Thalenor's Descent: stats, battle, Shop, Forge, and the vortex.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://poke-chop5678.github.io/thalenors-descent-site/assets/images/header-capsule.png">
 	<link rel="icon" href="assets/images/icon.png" type="image/png">
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<header class="site-header">
-		<div class="wrap site-header__inner">
+	<header class="site-header" data-header>
+		<div class="site-header__inner">
 			<a class="brand" href="index.html" aria-label="Thalenor's Descent home">
-				<img src="assets/images/logo.png" alt="Thalenor's Descent" width="220" height="80" decoding="async">
+				<span class="brand__mark">Thalenor's Descent</span>
 			</a>
-			<nav class="site-nav" aria-label="Primary">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
 				<a href="index.html">Home</a>
-				<details class="nav-group" open>
+				<details class="nav-group">
 					<summary aria-current="page">Guides</summary>
 					<div class="nav-group__menu">
 						<a href="how-to-play.html">How to Play</a>
@@ -35,58 +43,65 @@
 	</header>
 
 	<main id="main">
-		<div class="wrap page-hero">
-			<p class="kicker">Guidance</p>
-			<h1>Hints</h1>
-			<p>Short tips drawn from the in-game tutorials. Light on spoilers. Enough to stop common early mistakes.</p>
-		</div>
+		<section class="page-hero">
+			<img class="page-hero__art" src="assets/images/screenshots/shot-07.jpg?v=20261224" alt="" width="1600" height="900" decoding="async">
+			<div class="page-hero__shade" aria-hidden="true"></div>
+			<div class="wrap">
+				<p class="kicker">Tips</p>
+				<h1>Hints</h1>
+				<p>A few notes from the in-game tutorials. Enough to avoid the usual first-run mistakes.</p>
+			</div>
+		</section>
 
 		<div class="wrap content-stack">
 			<section>
 				<div class="tip-card">
-					<h3>Four stats that matter early</h3>
+					<h3>Four stats worth watching</h3>
 					<ul>
-						<li><strong>Vitality:</strong> a hero's health.</li>
-						<li><strong>Range:</strong> how far that hero can move each turn.</li>
-						<li><strong>Focus:</strong> how reliably they land hits in battle.</li>
-						<li><strong>Power Points:</strong> the budget that shapes card strength.</li>
+						<li><strong>Vitality:</strong> how much damage a champion can take.</li>
+						<li><strong>Range:</strong> how far that champion can move.</li>
+						<li><strong>Focus:</strong> how reliably they land hits.</li>
+						<li><strong>Deck Power:</strong> how strong their cards can be.</li>
 					</ul>
 				</div>
 				<div class="tip-card">
-					<h3>Board &amp; party</h3>
+					<h3>Board and party</h3>
 					<ul>
-						<li>Hover board elements for info before you commit a move.</li>
-						<li>Gold move highlights only show legal destinations.</li>
-						<li>Rest on Home for stronger Vitality recovery when you can spare the turn.</li>
-						<li>Double-click an enemy pawn to inspect its profile and deck before a fight.</li>
+						<li>Look at a room before you send a champion there.</li>
+						<li>Gold highlights mark the rooms a champion can actually reach.</li>
+						<li>Resting at Camp restores more Vitality.</li>
+						<li>Double-click an enemy to inspect it before the fight.</li>
+						<li>Keep someone near the path to the vortex. An escape into Thalenor costs a party life.</li>
 					</ul>
 				</div>
 				<div class="tip-card">
 					<h3>Battle</h3>
 					<ul>
-						<li>Your battle hand is what you fight with. Block and Heal matter, not only Attack.</li>
-						<li>Heroes in a fight may act in any order. Each acts once per battle round.</li>
-						<li>Both sides can hit. Read the enemy's next card, then play. Opposite swing arrows parry.</li>
-						<li>If multiple enemies are present, click a pawn to choose your target.</li>
+						<li>You fight with the battle hand. Block and Heal matter as much as Attack.</li>
+						<li>Champions in a fight may act in any order. Each acts once per battle round.</li>
+						<li>Read the card beside the enemy before you play. Both sides can hit.</li>
+						<li>Opposite swing arrows cancel. Only leftover Attack gets through.</li>
+						<li>Up still damages through Levitate. Down still damages through Duck. Left or Right still damages through Dodge.</li>
+						<li>If more than one enemy is in the room, click a pawn to pick the target.</li>
 					</ul>
 				</div>
 				<div class="tip-card">
-					<h3>Shop, Forge &amp; Deck</h3>
+					<h3>Shop, Forge, and Deck</h3>
 					<ul>
-						<li>Shopping and forging do not spend your Prep action. Buy or upgrade, then finish Prep.</li>
-						<li>Gems buy cards at the Shop. Forge tokens upgrade card stats at the Forge.</li>
-						<li>Holding stages new cards. Sell only from Holding top. The battle hand must stay full.</li>
-						<li>Outside battle you can rearrange freely. Never leave an empty hand slot.</li>
+						<li>Shopping and forging do not spend the Prep action.</li>
+						<li>Shop and Forge open during Wave Prep and close when the wave starts.</li>
+						<li>Gems buy cards. Forge Tokens raise card stats.</li>
+						<li>New cards wait in Holding. Sell only from the top of Holding. Keep the battle hand full.</li>
 					</ul>
 				</div>
 				<div class="tip-card">
 					<h3>The vortex</h3>
 					<ul>
 						<li>Guard the center. An enemy that reaches the vortex escapes into Thalenor and costs a party life.</li>
-						<li>Plan in Wave Prep: who fights where, who rests, who shops, who searches.</li>
-						<li>Matching swing arrows boost Attack. The right direction also pierces Levitate, Duck, or Dodge.</li>
-						<li>At 0 lives you can reattempt this board from the start, or return to the Game Lobby.</li>
-						<li>You can turn Game Tips off in Settings anytime, and reopen tutorials from the menu.</li>
+						<li>In Wave Prep, decide who fights, who rests, who shops, and who searches.</li>
+						<li>Clear Scavengers before they steal search finds.</li>
+						<li>At 0 lives you can retry this board, or return to the Game Lobby.</li>
+						<li>Game Tips can be turned off in Settings. Tutorials can be opened again from the menu.</li>
 					</ul>
 				</div>
 			</section>
@@ -94,16 +109,20 @@
 	</main>
 
 	<footer class="site-footer">
-		<nav aria-label="Footer">
-			<a href="index.html">Home</a>
-			<a href="how-to-play.html">How to Play</a>
-			<a href="quickstart.html">Quickstart</a>
-			<a href="rulebook.html">Rulebook</a>
-			<a href="hints.html">Hints</a>
-			<a href="updates.html">Updates</a>
-			<a href="about.html">About</a>
-		</nav>
-		<p>Thalenor's Descent</p>
+		<div class="wrap site-footer__inner">
+			<p class="site-footer__brand">Thalenor's Descent</p>
+			<nav aria-label="Footer">
+				<a href="index.html">Home</a>
+				<a href="how-to-play.html">How to Play</a>
+				<a href="quickstart.html">Quickstart</a>
+				<a href="rulebook.html">Rulebook</a>
+				<a href="hints.html">Hints</a>
+				<a href="updates.html">Updates</a>
+				<a href="about.html">About</a>
+			</nav>
+			<p class="fine">Four champions. Hold the vortex. Coming to Steam.</p>
+		</div>
 	</footer>
+	<script src="site.js" defer></script>
 </body>
 </html>

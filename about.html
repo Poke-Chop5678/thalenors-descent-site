@@ -4,19 +4,27 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>About · Thalenor's Descent</title>
-	<meta name="description" content="About the developer of Thalenor's Descent.">
+	<meta name="description" content="Thalenor's Descent is a labor of love built by solo developer Poke-Chop5678 over 1.5 years and 3,000 hours.">
+	<meta property="og:title" content="About · Thalenor's Descent">
+	<meta property="og:description" content="1.5 years and 3,000 hours of solo indie craftsmanship behind a dark-fantasy tabletop tactics game.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://poke-chop5678.github.io/thalenors-descent-site/assets/images/header-capsule.png">
 	<link rel="icon" href="assets/images/icon.png" type="image/png">
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<header class="site-header">
-		<div class="wrap site-header__inner">
+	<header class="site-header" data-header>
+		<div class="site-header__inner">
 			<a class="brand" href="index.html" aria-label="Thalenor's Descent home">
-				<img src="assets/images/logo.png" alt="Thalenor's Descent" width="220" height="80" decoding="async">
+				<span class="brand__mark">Thalenor's Descent</span>
 			</a>
-			<nav class="site-nav" aria-label="Primary">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
 				<a href="index.html">Home</a>
 				<details class="nav-group">
 					<summary>Guides</summary>
@@ -35,53 +43,98 @@
 	</header>
 
 	<main id="main">
-		<div class="wrap page-hero">
-			<p class="kicker">Credits</p>
-			<h1>About the Developer</h1>
-			<p>A short note on who is building Thalenor's Descent.</p>
-		</div>
+		<section class="page-hero">
+			<img class="page-hero__art" src="assets/images/screenshots/shot-06.jpg?v=20261224" alt="" width="1600" height="900" decoding="async">
+			<div class="page-hero__shade" aria-hidden="true"></div>
+			<div class="wrap">
+				<p class="eyebrow">About</p>
+				<h1>Behind the Rift</h1>
+				<p>A dark-fantasy tabletop tactics game built by one indie developer for solo command or four-player Steam co-op.</p>
+			</div>
+		</section>
 
 		<div class="wrap content-stack">
 			<section>
-				<div class="lore-block">
-					<h2>Solo build</h2>
-					<p>
-						<em>Thalenor's Descent</em> is an indie dark-fantasy tabletop raid built in Godot by an independent developer.
-						The goal is a party-driven board game that feels alive: Prep, movement, readable clashes, and a vortex that never stops threatening the center.
-					</p>
-					<p>
-						Steam playtesting is ongoing. Feedback from playtesters shapes balance, onboarding, and co-op.
-					</p>
-					<p>
-						<strong>Contact / handle:</strong> Poke-Chop5678
-					</p>
-					<a class="btn primary" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">
-						Wishlist on Steam
-					</a>
+				<div class="about-card">
+					<div class="about-card__copy">
+						<p class="eyebrow">Built by Poke&#8209;Chop5678</p>
+						<h2>A true labor of love.</h2>
+						<p>
+							Over the past <strong>1.5 years and 3,000 hours</strong>, I have designed and built every single piece of Thalenor's Descent myself, from the board rules, card synergies, and 3D figurines down to the smallest combat nuances and UI details.
+						</p>
+						<p>
+							I wanted to make the kind of tense tabletop game I always wished existed on Steam: one where you see the enemy's next card before you commit, every parry and gamble matters, and you can either command all four champions solo or split the seats with friends in co-op.
+						</p>
+						<p>
+							Closed Steam playtests are underway now, and player feedback directly shapes balance, pacing, and co-op as we push toward launch.
+						</p>
+						<div class="about-stats" aria-label="Development milestones">
+							<div class="about-stat">
+								<strong>1.5 Years</strong>
+								<span>In active development</span>
+							</div>
+							<div class="about-stat">
+								<strong>3,000 Hours</strong>
+								<span>Designed &amp; crafted solo</span>
+							</div>
+							<div class="about-stat">
+								<strong>1 to 4 Players</strong>
+								<span>Solo or Steam co-op</span>
+							</div>
+						</div>
+						<div class="actions">
+							<a class="btn primary" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">Wishlist on Steam</a>
+							<a class="btn ghost" href="how-to-play.html">How to play</a>
+						</div>
+					</div>
+					<figure class="about-card__media">
+						<img
+							src="assets/images/screenshots/shot-01.jpg?v=20261224"
+							alt="Kaltor's Vault dungeon battle beside the glowing vortex"
+							width="1600"
+							height="900"
+							loading="lazy"
+							decoding="async"
+						>
+					</figure>
 				</div>
 			</section>
 
 			<section>
-				<h2>The game in brief</h2>
-				<p>
-					Four champions. One collapsing rift. Keep the horde out of the vortex.
-					Outthink simultaneous card and dice clashes, clear named lands, forge your party, and invite friends on Steam when you want to split the board.
-				</p>
+				<h2>Why it plays the way it does</h2>
+				<div class="run-grid about-pillars">
+					<div class="run-item">
+						<h3>No blind guessing</h3>
+						<p>Enemies telegraph their next card before you act. Every clash, parry, and risk is your call.</p>
+					</div>
+					<div class="run-item">
+						<h3>Shared stakes</h3>
+						<p>One life pool, four seats. A fallen champion or a breach into the vortex hurts the whole party.</p>
+					</div>
+					<div class="run-item">
+						<h3>Solo or with friends</h3>
+						<p>Run the whole board yourself, or split the four champions across friends on Steam.</p>
+					</div>
+				</div>
 			</section>
 		</div>
 	</main>
 
 	<footer class="site-footer">
-		<nav aria-label="Footer">
-			<a href="index.html">Home</a>
-			<a href="how-to-play.html">How to Play</a>
-			<a href="quickstart.html">Quickstart</a>
-			<a href="rulebook.html">Rulebook</a>
-			<a href="hints.html">Hints</a>
-			<a href="updates.html">Updates</a>
-			<a href="about.html">About</a>
-		</nav>
-		<p>Thalenor's Descent</p>
+		<div class="wrap site-footer__inner">
+			<p class="site-footer__brand">Thalenor's Descent</p>
+			<nav aria-label="Footer">
+				<a href="index.html">Home</a>
+				<a href="how-to-play.html">How to Play</a>
+				<a href="quickstart.html">Quickstart</a>
+				<a href="rulebook.html">Rulebook</a>
+				<a href="hints.html">Hints</a>
+				<a href="updates.html">Updates</a>
+				<a href="about.html">About</a>
+			</nav>
+			<p class="fine">Four champions. Hold the vortex. Coming to Steam.</p>
+		</div>
 	</footer>
+	<script src="site.js" defer></script>
 </body>
 </html>

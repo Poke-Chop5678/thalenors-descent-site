@@ -4,23 +4,27 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Thalenor's Descent</title>
-	<meta name="description" content="Four champions. One collapsing rift. Keep the horde out of the vortex. A tactical tabletop raid with simultaneous card and dice clashes. Coming to Steam.">
+	<meta name="description" content="Four champions hold a collapsing rift. Keep the horde out of the vortex. Coming to Steam.">
 	<meta property="og:title" content="Thalenor's Descent">
-	<meta property="og:description" content="Four champions. One collapsing rift. Keep the horde out of the vortex. Position your party, outthink the clash, and hold the line.">
+	<meta property="og:description" content="Four champions. One collapsing rift. Keep the horde out of the vortex.">
 	<meta property="og:type" content="website">
-	<meta property="og:image" content="assets/images/header-capsule.png">
+	<meta property="og:image" content="https://poke-chop5678.github.io/thalenors-descent-site/assets/images/header-capsule.png">
 	<link rel="icon" href="assets/images/icon.png" type="image/png">
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<header class="site-header">
-		<div class="wrap site-header__inner">
+	<header class="site-header" data-header>
+		<div class="site-header__inner">
 			<a class="brand" href="index.html" aria-label="Thalenor's Descent home">
-				<img src="assets/images/logo.png" alt="Thalenor's Descent" width="220" height="80" decoding="async">
+				<span class="brand__mark">Thalenor's Descent</span>
 			</a>
-			<nav class="site-nav" aria-label="Primary">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
 				<a href="index.html" aria-current="page">Home</a>
 				<details class="nav-group">
 					<summary>Guides</summary>
@@ -42,271 +46,441 @@
 		<section class="hero" aria-labelledby="hero-heading">
 			<img
 				class="hero__art"
-				src="assets/images/header-capsule.png"
+				src="assets/images/screenshots/shot-06.jpg?v=20261224"
 				alt=""
-				width="1920"
-				height="620"
+				width="1600"
+				height="900"
 				decoding="async"
 				fetchpriority="high"
 			>
 			<div class="hero__shade" aria-hidden="true"></div>
-			<div class="wrap hero__content">
-				<p class="kicker">Coming to Steam</p>
-				<h1 id="hero-heading">Four champions. One collapsing rift.</h1>
-				<p class="lede">
-					Keep the horde out of the vortex.
-					A tear has opened at the center of the board, and a dark army is marching straight for it.
-					Every monster that reaches the vortex bleeds into Thalenor and costs your party a life.
-				</p>
-				<div class="actions">
-					<a class="btn primary" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">
-						Wishlist on Steam
-					</a>
-					<a class="btn ghost" href="how-to-play.html">How to play</a>
+			<div class="wrap hero__inner">
+				<div class="hero__content">
+					<p class="eyebrow">Coming to Steam</p>
+					<h1 id="hero-heading">Keep the horde out of the vortex.</h1>
+					<p class="lede">
+						Four champions hold a collapsing rift. Enemies march for the center. If one slips into the vortex, it reaches Thalenor and the party loses a life.
+					</p>
+					<div class="actions">
+						<a class="btn primary" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">Wishlist on Steam</a>
+						<a class="btn ghost" href="how-to-play.html">How to play</a>
+					</div>
+				</div>
+				<div class="hero__pillars" aria-label="Core pillars">
+					<div class="hero__pillar">
+						<strong>Hold the board</strong>
+						<span>Stop the march before it reaches the rift in the center.</span>
+					</div>
+					<div class="hero__pillar">
+						<strong>Read the next card</strong>
+						<span>The enemy telegraphs what it plays. Then you answer.</span>
+					</div>
+					<div class="hero__pillar">
+						<strong>Solo or co-op</strong>
+						<span>Command all four champions, or split the seats on Steam.</span>
+					</div>
 				</div>
 			</div>
 		</section>
 
-		<section class="panel">
-			<div class="wrap">
-				<div class="play-styles__intro">
-					<h2>A tactical tabletop raid</h2>
-					<p>
-						<em>Thalenor's Descent</em> puts four heroes on a shifting board.
-						You plan the round, read the enemy's next move, and resolve combat in simultaneous card and dice clashes.
-						No auto-battling. No safe turns. Hold the center, or lose everything.
-					</p>
-				</div>
-				<ul class="play-styles">
-					<li class="play-style">
-						<p class="play-style__label">Combat</p>
-						<h3>Outthink the Clash</h3>
-						<p>
-							See the enemy's next card before you commit. Pair Attack, Block, Focus, and items against their play, then reveal together.
-							A bad roll can punish either side. Choke off lanes, stall spawners, and intercept threats before they reach the center.
-						</p>
-					</li>
-					<li class="play-style">
-						<p class="play-style__label">Progress</p>
-						<h3>Build &amp; Push Deeper</h3>
-						<p>
-							Fight across named lands, unlock new destinations, and chase high scores as the tournament deepens.
-							Spend Forge tokens, hunt gems for Shop cards that can tilt a hard clash, and break through dungeons guarded by elite Disciples
-							before facing the Dragon Sorcerer himself.
-						</p>
-					</li>
-				</ul>
-			</div>
-		</section>
+		<div class="rune-rule" aria-hidden="true"></div>
 
-		<section class="panel">
-			<div class="wrap showcase">
-				<div class="showcase__copy">
-					<h2>Game Lobby</h2>
+		<section class="section">
+			<div class="wrap combat-split">
+				<div>
+					<p class="eyebrow">Combat</p>
+					<h2>See the card. Then strike.</h2>
 					<p>
-						Create a party or open a saved one. Set difficulty and Game Rules.
-						Start a new run, continue where you left off, or invite friends on Steam and split the party.
+						Each champion keeps a full hand of four battle cards. Play one, and the next card from the Deck slides straight into that slot.
 					</p>
-					<p>
-						Before a fresh run, Choose Your Champions: pick a class and name for each color.
-						Warrior, Assassin, Archer, Wizard, Cleric, or Bard. Specialty and starter defense show on the class cards so you know what you are picking.
-					</p>
+					<ul class="combat-points">
+						<li><strong>Attack, Block, and Heal</strong> all pull weight in every room fight.</li>
+						<li><strong>Opposite swing arrows cancel.</strong> Only leftover Attack breaks through.</li>
+						<li><strong>Match the evasion:</strong> Up hits Levitate, Down hits Duck, Left or Right hits Dodge.</li>
+						<li><strong>Focus drives the d100.</strong> High rolls can land a devastating Perfect Strike.</li>
+					</ul>
 				</div>
-				<figure class="showcase__figure">
+				<figure
+					class="combat-frame"
+					data-lightbox-single
+					data-src="assets/images/screenshots/shot-08.jpg?v=20261224"
+					data-alt="Highlands room battle right outside the glowing vortex"
+					data-caption="Highlands battle: champions intercept enemies right beside the glowing vortex."
+					tabindex="0"
+					role="button"
+					aria-label="Enlarge combat screenshot"
+				>
 					<img
-						src="assets/images/library-capsule.png"
-						alt="Thalenor's Descent key art: party of heroes before a storm-lit castle"
-						width="1920"
-						height="620"
+						src="assets/images/screenshots/shot-08.jpg?v=20261224"
+						alt="Highlands room battle right outside the glowing vortex"
+						width="1600"
+						height="900"
 						loading="lazy"
 						decoding="async"
 					>
-					<figcaption>Difficulty, Game Rules, then Start, Continue, or Multiplayer.</figcaption>
+					<figcaption>
+						<span>Champions hold the rooms right outside the glowing vortex.</span>
+						<span class="zoom-hint">Click to enlarge</span>
+					</figcaption>
 				</figure>
 			</div>
 		</section>
 
-		<section class="panel">
+		<div class="rune-rule" aria-hidden="true"></div>
+
+		<section class="section">
 			<div class="wrap">
-				<h2>How you hold the line</h2>
-				<ul class="feature-grid">
-					<li class="feature-card">
-						<h3>Named lands</h3>
-						<p>Clear boards, unlock the next destination, and push for high scores. Placement and Prep matter as much as the clash.</p>
+				<div class="section__head section__head--center">
+					<p class="eyebrow eyebrow--center">Champions</p>
+					<h2>Six classes. Four seats.</h2>
+					<p>
+						Draft four champions from six classes. Name every seat and build your own comp. Select a figurine to inspect its specialty attack.
+					</p>
+				</div>
+
+				<ul class="champions-stage" role="list">
+					<li>
+						<button
+							class="champion-pedestal is-active"
+							type="button"
+							aria-pressed="true"
+							data-champion
+							data-role="Warrior"
+							data-spec="Armored Attack"
+							data-desc="Stands in front and takes hits meant for the rest of the party."
+						>
+							<img src="assets/images/champions/warrior.webp" alt="Warrior 3D figurine" width="720" height="900" loading="lazy" decoding="async">
+							<span class="champion-pedestal__role">Warrior</span>
+							<span class="champion-pedestal__spec">Armored Attack</span>
+						</button>
 					</li>
-					<li class="feature-card">
-						<h3>Readable fights</h3>
-						<p>Every champion keeps a full battle hand. Replace cards, never empty the row. Read the next play, then commit.</p>
+					<li>
+						<button
+							class="champion-pedestal"
+							type="button"
+							aria-pressed="false"
+							data-champion
+							data-role="Assassin"
+							data-spec="Sneak Attack"
+							data-desc="Waits for an opening, then punishes an enemy that already committed."
+						>
+							<img src="assets/images/champions/assassin.webp" alt="Assassin 3D figurine" width="720" height="900" loading="lazy" decoding="async">
+							<span class="champion-pedestal__role">Assassin</span>
+							<span class="champion-pedestal__spec">Sneak Attack</span>
+						</button>
 					</li>
-					<li class="feature-card">
+					<li>
+						<button
+							class="champion-pedestal"
+							type="button"
+							aria-pressed="false"
+							data-champion
+							data-role="Archer"
+							data-spec="Marked Attack"
+							data-desc="Marks a threat and keeps pressure on it from range."
+						>
+							<img src="assets/images/champions/archer.webp" alt="Archer 3D figurine" width="720" height="900" loading="lazy" decoding="async">
+							<span class="champion-pedestal__role">Archer</span>
+							<span class="champion-pedestal__spec">Marked Attack</span>
+						</button>
+					</li>
+					<li>
+						<button
+							class="champion-pedestal"
+							type="button"
+							aria-pressed="false"
+							data-champion
+							data-role="Wizard"
+							data-spec="Blast Attack"
+							data-desc="Hits a packed room with one wide strike."
+						>
+							<img src="assets/images/champions/wizard.webp" alt="Wizard 3D figurine" width="720" height="900" loading="lazy" decoding="async">
+							<span class="champion-pedestal__role">Wizard</span>
+							<span class="champion-pedestal__spec">Blast Attack</span>
+						</button>
+					</li>
+					<li>
+						<button
+							class="champion-pedestal"
+							type="button"
+							aria-pressed="false"
+							data-champion
+							data-role="Cleric"
+							data-spec="Mend Attack"
+							data-desc="Strikes, then helps the party stay on its feet."
+						>
+							<img src="assets/images/champions/cleric.webp" alt="Cleric 3D figurine" width="720" height="900" loading="lazy" decoding="async">
+							<span class="champion-pedestal__role">Cleric</span>
+							<span class="champion-pedestal__spec">Mend Attack</span>
+						</button>
+					</li>
+					<li>
+						<button
+							class="champion-pedestal"
+							type="button"
+							aria-pressed="false"
+							data-champion
+							data-role="Bard"
+							data-spec="Rally Attack"
+							data-desc="Lifts the next ally fight and keeps the party moving."
+						>
+							<img src="assets/images/champions/bard.webp" alt="Bard 3D figurine" width="720" height="900" loading="lazy" decoding="async">
+							<span class="champion-pedestal__role">Bard</span>
+							<span class="champion-pedestal__spec">Rally Attack</span>
+						</button>
+					</li>
+				</ul>
+
+				<div class="champion-detail">
+					<div class="champion-detail__copy" aria-live="polite">
+						<strong data-champion-title>Warrior · Armored Attack</strong>
+						<p data-champion-desc>Stands in front and takes hits meant for the rest of the party.</p>
+					</div>
+					<div class="seat-legend" aria-label="Party seat colors">
+						<span class="seat-legend__label">Any seat takes any class:</span>
+						<span class="seat-dot seat-dot--blue">Blue</span>
+						<span class="seat-dot seat-dot--gold">Gold</span>
+						<span class="seat-dot seat-dot--purple">Purple</span>
+						<span class="seat-dot seat-dot--green">Green</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<div class="rune-rule" aria-hidden="true"></div>
+
+		<section class="section">
+			<div class="wrap">
+				<div class="section__head section__head--center">
+					<p class="eyebrow eyebrow--center">A round</p>
+					<h2>Place the party. Then hold the center.</h2>
+					<p>
+						Every wave opens with a short prep. Choose where each champion stands, who rests, and who searches before the horde marches.
+					</p>
+				</div>
+				<ol class="timeline">
+					<li class="timeline__step">
+						<span class="timeline__num">1</span>
+						<span class="timeline__label">Prep</span>
+						<h3>Give the orders</h3>
+						<p>Battle, Rest, or Search. Shop and Forge stay open while a champion stands on those floors.</p>
+					</li>
+					<li class="timeline__step">
+						<span class="timeline__num">2</span>
+						<span class="timeline__label">Wave</span>
+						<h3>Cut the march</h3>
+						<p>Enemies walk toward the vortex. Spawners keep feeding the board until the wave is spent.</p>
+					</li>
+					<li class="timeline__step">
+						<span class="timeline__num">3</span>
+						<span class="timeline__label">Fight</span>
+						<h3>Read, then strike</h3>
+						<p>Check the card beside the enemy, then play from a full hand. Both sides can land a hit.</p>
+					</li>
+					<li class="timeline__step">
+						<span class="timeline__num">4</span>
+						<span class="timeline__label">Hold the line</span>
+						<h3>Outlast the wave</h3>
+						<p>Clear every wave before your shared life pool runs dry. Fall, and regroup for another shot.</p>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<div class="rune-rule" aria-hidden="true"></div>
+
+		<section class="section">
+			<div class="wrap">
+				<div class="section__head">
+					<p class="eyebrow">The lands</p>
+					<h2>Five lands. Malakor waits at the end.</h2>
+					<p>
+						Every new party starts in the Highlands. Win a land on Normal to open the next. Each land pairs a surface board with a dungeon hold.
+					</p>
+				</div>
+				<ol class="lands-trail">
+					<li class="land-node land-node--ice">
+						<p class="land-node__index">01</p>
+						<h3>Highlands</h3>
+						<p>Ice and high stone. Every new party starts here.</p>
+					</li>
+					<li class="land-node land-node--briar">
+						<p class="land-node__index">02</p>
+						<h3>Briar</h3>
+						<p>Thick woods. The paths close in, and the forest fights back.</p>
+					</li>
+					<li class="land-node land-node--flats">
+						<p class="land-node__index">03</p>
+						<h3>Flats</h3>
+						<p>Open waste. Long walks and little cover.</p>
+					</li>
+					<li class="land-node land-node--murk">
+						<p class="land-node__index">04</p>
+						<h3>Murk</h3>
+						<p>Poison marsh. Malakor's first betrayal sits in the water.</p>
+					</li>
+					<li class="land-node land-node--ember">
+						<p class="land-node__index">05</p>
+						<h3>Cinders</h3>
+						<p>Burned ashland. The last road runs to Malakor's Lair.</p>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<div class="rune-rule" aria-hidden="true"></div>
+
+		<section class="section">
+			<div class="wrap">
+				<div class="section__head section__head--center">
+					<p class="eyebrow eyebrow--center">Screens</p>
+					<h2>On the board.</h2>
+					<p>Select a view below, or click the main capture to inspect cards and tiles up close.</p>
+				</div>
+
+				<figure class="gallery-feature" data-gallery-open tabindex="0" role="button" aria-label="Enlarge selected screenshot">
+					<img
+						src="assets/images/screenshots/shot-01.jpg?v=20261224"
+						alt="Kaltor's Vault dungeon battle beside the glowing vortex"
+						width="1600"
+						height="900"
+						loading="lazy"
+						decoding="async"
+						data-gallery-img
+					>
+					<figcaption>
+						<span data-gallery-caption>Kaltor's Vault: champions fight inside the icy dungeon beside the vortex.</span>
+						<span class="zoom-hint">Click to enlarge</span>
+					</figcaption>
+				</figure>
+
+				<div class="gallery-thumbs" role="tablist" aria-label="Screenshot gallery">
+					<button class="gallery-thumb is-active" type="button" role="tab" aria-selected="true"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-01.jpg?v=20261224"
+						data-alt="Kaltor's Vault dungeon battle beside the glowing vortex"
+						data-caption="Kaltor's Vault: champions fight inside the icy dungeon beside the vortex.">
+						<img src="assets/images/screenshots/shot-01.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+					<button class="gallery-thumb" type="button" role="tab" aria-selected="false"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-05.jpg?v=20261224"
+						data-alt="Highlands board during Prep with champions positioned near the vortex"
+						data-caption="Highlands Prep: position champions to intercept incoming threats.">
+						<img src="assets/images/screenshots/shot-05.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+					<button class="gallery-thumb" type="button" role="tab" aria-selected="false"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-04.jpg?v=20261224"
+						data-alt="The Shop screen with Tier I to III cards for sale"
+						data-caption="The Shop: spend gems on Tier I to III cards while on a Shop floor.">
+						<img src="assets/images/screenshots/shot-04.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+					<button class="gallery-thumb" type="button" role="tab" aria-selected="false"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-03.jpg?v=20261224"
+						data-alt="The Forge screen for spending Forge Tokens on card upgrades"
+						data-caption="The Forge: spend Forge Tokens to upgrade your champion's cards.">
+						<img src="assets/images/screenshots/shot-03.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+					<button class="gallery-thumb" type="button" role="tab" aria-selected="false"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-02.jpg?v=20261224"
+						data-alt="Champion deck view showing Hand, Queue, and Holding slots"
+						data-caption="Champion Deck: the battle hand stays full, with Queue and Holding beside it.">
+						<img src="assets/images/screenshots/shot-02.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+					<button class="gallery-thumb" type="button" role="tab" aria-selected="false"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-06.jpg?v=20261224"
+						data-alt="Highlands wave arena centered on the glowing vortex"
+						data-caption="Highlands arena: the vortex waits at the center of the board.">
+						<img src="assets/images/screenshots/shot-06.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+					<button class="gallery-thumb" type="button" role="tab" aria-selected="false"
+						data-gallery-thumb
+						data-src="assets/images/screenshots/shot-07.jpg?v=20261224"
+						data-alt="Wide view of Kaltor's Vault dungeon shrouded in mist"
+						data-caption="Kaltor's Vault overview: misty stone halls surrounding the center rift.">
+						<img src="assets/images/screenshots/shot-07.jpg?v=20261224" alt="" width="1600" height="900" loading="lazy" decoding="async">
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<div class="rune-rule" aria-hidden="true"></div>
+
+		<section class="section">
+			<div class="wrap">
+				<div class="section__head">
+					<p class="eyebrow">Starting a run</p>
+					<h2>Make a party. Set the board. Begin.</h2>
+					<p>
+						Build a party, pick your land and difficulty, and jump in solo or split the four seats with friends in Steam co-op.
+					</p>
+				</div>
+				<div class="run-grid">
+					<div class="run-item">
 						<h3>Shared lives</h3>
-						<p>One party life pool for the whole run. A fallen champion costs a life. A vortex leak costs a life. At zero, reattempt the board or return to the Lobby.</p>
-					</li>
-					<li class="feature-card">
-						<h3>Solo or co-op</h3>
-						<p>Command all four yourself, or invite friends via Steam, split the party, and coordinate in real time.</p>
-					</li>
-				</ul>
-			</div>
-		</section>
-
-		<section class="panel">
-			<div class="wrap">
-				<div class="gallery__intro">
-					<h2>On the board</h2>
-					<p>
-						Screenshots from play: vortex defense, deck loadout, Shop, and the party under pressure.
-					</p>
+						<p>One pool for the whole run: Easy 8, Normal 6, Hard 5, Nightmare 4. A fallen champion or vortex leak costs a life.</p>
+					</div>
+					<div class="run-item">
+						<h3>A full hand</h3>
+						<p>Your four-card hand stays full. Upgrades wait in Holding until you slot them in or cash them out.</p>
+					</div>
+					<div class="run-item">
+						<h3>Shop and Forge</h3>
+						<p>Gems buy cards. Forge Tokens raise a card. The party grows from kit, finds, and the Forge.</p>
+					</div>
+					<div class="run-item">
+						<h3>Chronicle</h3>
+						<p>Each saved party keeps discoveries, fragment puzzles, and high scores across lands and difficulties.</p>
+					</div>
 				</div>
-				<ul class="shot-grid">
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-01.jpg" alt="Board with corner hero cards, wave HUD, and living tiles" width="1600" height="858" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-02.jpg" alt="Hero deck view with Holding slot and battle cards" width="1600" height="857" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-03.jpg" alt="Dungeon board under mist with pillars and party UI" width="1600" height="854" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-04.jpg" alt="Shop offers with cards, gems, and Holding" width="1600" height="912" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-05.jpg" alt="Party on the board during Prep and movement" width="1600" height="852" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-06.jpg" alt="Wave arena centered on the vortex" width="1600" height="857" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-07.jpg" alt="Wide board view with shops, hazards, and realm heroes" width="1600" height="857" loading="lazy" decoding="async">
-						</figure>
-					</li>
-					<li>
-						<figure class="shot-grid__item">
-							<img src="assets/images/screenshots/shot-08.jpg" alt="Close board view: heroes, enemies, and a glowing vortex room" width="1600" height="860" loading="lazy" decoding="async">
-						</figure>
-					</li>
-				</ul>
 			</div>
 		</section>
 
-		<section class="panel">
+		<section class="section">
 			<div class="wrap">
-				<div class="gallery__intro">
-					<h2>Meet the company</h2>
+				<div class="cta-band">
+					<p class="eyebrow eyebrow--center">The rift is open</p>
+					<h2>Can your party keep them out?</h2>
 					<p>
-						Four colors. Six classes. In Choose Your Champions you pick class and name.
-						Here is one look from each realm tint.
+						The horde won't wait. Wishlist Thalenor's Descent on Steam and be ready to hold the vortex.
 					</p>
+					<div class="actions">
+						<a class="btn primary" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">Wishlist on Steam</a>
+						<a class="btn ghost" href="quickstart.html">Read the Quickstart</a>
+					</div>
 				</div>
-				<ul class="company-grid">
-					<li>
-						<figure class="company-card">
-							<img
-								src="assets/images/company/frostfall-occultist.jpg"
-								alt="Frostfall Wizard portrait"
-								width="720"
-								height="1080"
-								loading="lazy"
-								decoding="async"
-							>
-							<figcaption>
-								<span class="company-card__realm">Frostfall</span>
-								<span class="company-card__class">Wizard</span>
-							</figcaption>
-						</figure>
-					</li>
-					<li>
-						<figure class="company-card">
-							<img
-								src="assets/images/company/dustveil-reaper.jpg"
-								alt="Dustveil Assassin portrait"
-								width="720"
-								height="1080"
-								loading="lazy"
-								decoding="async"
-							>
-							<figcaption>
-								<span class="company-card__realm">Dustveil</span>
-								<span class="company-card__class">Assassin</span>
-							</figcaption>
-						</figure>
-					</li>
-					<li>
-						<figure class="company-card">
-							<img
-								src="assets/images/company/shadowfen-crusader.jpg"
-								alt="Shadowfen Warrior portrait"
-								width="720"
-								height="1080"
-								loading="lazy"
-								decoding="async"
-							>
-							<figcaption>
-								<span class="company-card__realm">Shadowfen</span>
-								<span class="company-card__class">Warrior</span>
-							</figcaption>
-						</figure>
-					</li>
-					<li>
-						<figure class="company-card">
-							<img
-								src="assets/images/company/everglade-strider.jpg"
-								alt="Everglade Archer portrait"
-								width="720"
-								height="1080"
-								loading="lazy"
-								decoding="async"
-							>
-							<figcaption>
-								<span class="company-card__realm">Everglade</span>
-								<span class="company-card__class">Archer</span>
-							</figcaption>
-						</figure>
-					</li>
-				</ul>
-			</div>
-		</section>
-
-		<section class="panel">
-			<div class="wrap lore-block">
-				<h2>The rift is widening</h2>
-				<p>
-					Something tore open at the heart of the board. The vanguard is already on the march.
-					Your party is all that stands between the horde and Thalenor.
-				</p>
-				<p class="close">Can your party keep them out of the vortex?</p>
-				<a class="btn primary" href="https://store.steampowered.com/app/4846410/" rel="noopener noreferrer">
-					Wishlist on Steam
-				</a>
 			</div>
 		</section>
 	</main>
 
 	<footer class="site-footer">
-		<nav aria-label="Footer">
-			<a href="index.html">Home</a>
-			<a href="how-to-play.html">How to Play</a>
-			<a href="quickstart.html">Quickstart</a>
-			<a href="rulebook.html">Rulebook</a>
-			<a href="hints.html">Hints</a>
-			<a href="updates.html">Updates</a>
-			<a href="about.html">About</a>
-		</nav>
-		<p>Thalenor's Descent</p>
+		<div class="wrap site-footer__inner">
+			<p class="site-footer__brand">Thalenor's Descent</p>
+			<nav aria-label="Footer">
+				<a href="index.html">Home</a>
+				<a href="how-to-play.html">How to Play</a>
+				<a href="quickstart.html">Quickstart</a>
+				<a href="rulebook.html">Rulebook</a>
+				<a href="hints.html">Hints</a>
+				<a href="updates.html">Updates</a>
+				<a href="about.html">About</a>
+			</nav>
+			<p class="fine">Four champions. Hold the vortex. Coming to Steam.</p>
+		</div>
 	</footer>
+
+	<div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+		<button class="lightbox__close" type="button" data-lightbox-close aria-label="Close">×</button>
+		<button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Previous screenshot">‹</button>
+		<img class="lightbox__img" data-lightbox-img src="" alt="">
+		<p class="lightbox__caption" data-lightbox-caption></p>
+		<button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Next screenshot">›</button>
+	</div>
+
+	<script src="site.js" defer></script>
 </body>
 </html>
