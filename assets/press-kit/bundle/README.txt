@@ -1,7 +1,7 @@
 Thalenor's Descent - Official Creator & Press Kit
 =================================================
 
-Developer / Publisher: FDDG Interactive (solo studio of Poke-Chop5678)
+Developer / Publisher: FDDG Interactive (solo indie studio)
 Website: https://thalenorsdescent.com
 Steam (Wishlist): https://store.steampowered.com/app/4846410/
 Press Contact: thalenorsdescent@gmail.com
