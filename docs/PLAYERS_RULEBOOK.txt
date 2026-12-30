@@ -212,6 +212,9 @@ in-game behavior. For a short on-ramp, see PLAYER_GUIDE.txt.
     teleports together to the paired room. Partial parties do not teleport.
 
   SPECIAL FLOORS (SUMMARY)
+  - Room borders: blue marks helpful rooms (Camp, Resting, Shop, Forge,
+    Sprint, Sigil, and Search rooms), red marks hazards and Spawners, and
+    brown marks neutral rooms.
   - Home Floor / Camp — Rest allowed; stronger idle rest.
   - Shop Floor — Rest allowed; open Shop.
   - Forge Floor — Rest allowed; open Forge.

@@ -149,6 +149,8 @@ Movement and the Board
     tether edge.
   - Walls stay for the run; between waves, some rooms reshuffle while you
     regroup at the vortex.
+  - Room borders show what to expect at a glance: blue marks helpful rooms,
+    red warns of hazards, and brown is neutral.
   - Special floors matter: Thorns hurt as you step; Sprint boosts range;
     Sludge slows; Bugs locks focus; Quick Sand is deadly if you linger;
     teleports move the whole party when all four stand together.
