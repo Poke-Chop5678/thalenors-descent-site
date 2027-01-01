@@ -12,7 +12,10 @@ Streaming, Monetization & Embargo
 ---------------------------------
 - Embargo: NONE. Stream, record, review, and post anytime.
 - Monetization: FULL permission granted on YouTube, Twitch, TikTok, and more.
-- Audio: All in-game music and sound effects are cleared for creators.
+- Audio: Permission granted to include in-game music and sound effects inside
+  gameplay videos and streams. Please do not re-upload the soundtrack on its
+  own. We do not register the music for automated claims; if you ever get a
+  mistaken flag, email thalenorsdescent@gmail.com and we will help sort it out.
 
 What's Inside This Pack
 -----------------------
